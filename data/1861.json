@@ -1,0 +1,61 @@
+{
+  "year": 1861,
+  "entries": [
+    {
+      "id": "zeng-1861-01-19",
+      "week_key": "1861-01-W3",
+      "month_week": "01-W3",
+      "continent": "asia",
+      "author": "曾国藩",
+      "work_title": "曾国藩日记",
+      "original_date_label": "咸豐十年十二月初九日（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "安庆 / 金陵 / 京师（湘军营次与直隶任所）",
+      "content_zh": "早，清理文书。饭后与尚斋下一局围棋。拟了几件奏折片稿，心绪郁结，久久不成。午后又下一局。连日得不到景德镇开仗的消息，心里空落落的。夜里读《淮南子·精神训》，至「大禹竭力以劳万民」一句，忽有所感。",
+      "content_orig": "早，清理文件。飯後與尚齋圍棋一局。擬作各摺片稿，心緒鬱悶，久不得就。中飯後又圍棋一局。日內，因不得景德鎮開仗之信，心中忽忽如有所失。清理文件。見客四次。江軍門自柏溪來見。是日，劉彤皆、姚慕庭回家過年。夜，倦甚，讀書不能終卷。因讀《淮南子·精神訓》，至「大禹竭力以勞萬民」句，若有所感。王夢龍值日。夜，初睡即夢魘，蓋近日精神極疲乏，凡不克自振。",
+      "inference_basis": ""
+    },
+    {
+      "id": "chesnut-1861-02-19",
+      "week_key": "1861-02-W3",
+      "month_week": "02-W3",
+      "continent": "americas",
+      "author": "玛丽·博伊金·切斯纳特 (Mary Boykin Chesnut)",
+      "work_title": "A Diary from Dixie / 迪克西日记",
+      "original_date_label": "February 19, 1861",
+      "date_precision": "exact",
+      "location": "查尔斯顿 / 里士满 / 卡姆登（美国南部邦联）",
+      "content_zh": "——崭新的邦联正在草拟、或者说重塑它的宪法。人人都想让戴维斯先生做总司令或总统；基特、博伊斯一伙则属意豪厄尔·科布当总统。",
+      "content_orig": "—The brand-new Confederacy is making or remodeling its Constitution. Everybody wants Mr. Davis to be General-in-Chief or President.",
+      "inference_basis": ""
+    },
+    {
+      "id": "chesnut-1861-03-26",
+      "week_key": "1861-03-W4",
+      "month_week": "03-W4",
+      "continent": "americas",
+      "author": "玛丽·博伊金·切斯纳特 (Mary Boykin Chesnut)",
+      "work_title": "A Diary from Dixie / 迪克西日记",
+      "original_date_label": "March 26, 1861",
+      "date_precision": "exact",
+      "location": "查尔斯顿 / 里士满 / 卡姆登（美国南部邦联）",
+      "content_zh": "——我刚从马尔伯里回来，那里积雪一尺深——几个月来天气都像五月或六月，冬天总算到了。连气候也和别的一切一样，全颠倒了。",
+      "content_orig": "—I have just come from Mulberry, where the snow was a foot deep—winter at last after months of apparently May or June weather. Even the climate, like everything else, is upside down.",
+      "inference_basis": ""
+    },
+    {
+      "id": "victoria-1861-08-27",
+      "week_key": "1861-08-W4",
+      "month_week": "08-W4",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "Tuesday, August 27, 1861.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "十一点，我们分乘自家四轮马车、另一辆车，还有小马，出发去罗斯城堡——那座著名的古堡废墟，肯马尔家族旧日的要塞。",
+      "content_orig": "At eleven o’clock we all started in our own sociable, and another of our carriages, and on ponies, for _Ross Castle_, the old ruin which was a celebrated stronghold, and from which the Kenma",
+      "inference_basis": ""
+    }
+  ]
+}

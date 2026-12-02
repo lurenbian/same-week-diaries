@@ -1,0 +1,19 @@
+{
+  "year": 1855,
+  "entries": [
+    {
+      "id": "victoria-1855-09-07",
+      "week_key": "1855-09-W1",
+      "month_week": "09-W1",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "September 7, 1855.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "七点一刻，我们到了亲爱的巴尔莫勒尔。穿过、甚至可以说是驶过那座老屋，感觉非常非常奇怪；连接正屋与附属房舍的那一段已经……",
+      "content_orig": "At a quarter-past seven o’clock we arrived at dear _Balmoral_. Strange, very strange, it seemed to me to drive past, indeed _through_, the old house;",
+      "inference_basis": ""
+    }
+  ]
+}

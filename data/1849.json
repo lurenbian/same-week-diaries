@@ -1,0 +1,19 @@
+{
+  "year": 1849,
+  "entries": [
+    {
+      "id": "victoria-1849-08-02",
+      "week_key": "1849-08-W1",
+      "month_week": "08-W1",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "On Board the Victoria and Albert, in the Cove of Cork, Thursday, August 2, 1849.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "航程虽快却不大舒服，总算到了。天色晴好，海面看着很平静，可涌浪厉害得叫人既读不了书，也做不成别的事。",
+      "content_orig": "Arrived here after a quick but not very pleasant passage. The day was fine and bright, and the sea to all appearance very smooth;",
+      "inference_basis": ""
+    }
+  ]
+}

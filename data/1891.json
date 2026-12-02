@@ -1,0 +1,33 @@
+{
+  "year": 1891,
+  "entries": [
+    {
+      "id": "pretyman-1891-01-02",
+      "week_key": "1891-01-W1",
+      "month_week": "01-W1",
+      "continent": "europe",
+      "author": "赫伯特·爱德华·普雷蒂曼 (H. E. Pretyman)",
+      "work_title": "Journal of an Expedition to the Kittar Mountains / 基塔尔山远征日记",
+      "original_date_label": "January 2, 1891",
+      "date_precision": "exact",
+      "location": "尼罗河—红海之间（英国远征队）",
+      "content_zh": "今夜动身去肯纳（尼罗河畔），东西再也凑不齐，早走不了。好歹如今诸事妥了，我已留下详细交代，让鲍尼下周随后赶来。",
+      "content_orig": "I leave to-night for Kenneh as I could not get all the things collected any sooner. However, at last everything seems to be right.",
+      "inference_basis": ""
+    },
+    {
+      "id": "xue-1891-02-09",
+      "week_key": "1891-02-W2",
+      "month_week": "02-W2",
+      "continent": "asia",
+      "author": "薛福成",
+      "work_title": "出使英法义比四国日记",
+      "original_date_label": "光緒十七年辛卯正月丙寅朔記（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "伦敦 / 巴黎（清廷驻欧使馆）",
+      "content_zh": "谨率参赞、随员等，向东南望阙叩头，遥贺元旦。欧美诸洲自古与中国隔绝不通；欧洲近数百年才稍稍能通中国，往来无阻不过数十年内之事。然观各国设官之意，颇有与中国暗合者：如英法义比等国办事亦各分厥部，每部设一尚书。",
+      "content_orig": "謹率參贊、隨員等，向東南望闕叩頭，遙賀元旦。 歐美諸洲，從古與中國隔絕不通。歐洲近數百年來，稍稍能通中國；其往來通行無阻，不過在數十年之內。然觀各國設官之意，頗有與中國暗合者。如英法義比等國辦事。亦各分厥部，每部設一尚書。有內部、戶部、學部、兵部、刑部、工部、藩部等尚書。內部即吏部，學部即禮部，藩部即理藩院也。",
+      "inference_basis": ""
+    }
+  ]
+}

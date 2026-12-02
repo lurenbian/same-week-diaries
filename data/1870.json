@@ -1,0 +1,61 @@
+{
+  "year": 1870,
+  "entries": [
+    {
+      "id": "alcott-1870-04-09",
+      "week_key": "1870-04-W2",
+      "month_week": "04-W2",
+      "continent": "americas",
+      "author": "露易莎·梅·奥尔科特 (Louisa May Alcott)",
+      "work_title": "Her Life, Letters, and Journals / 生平、书信与日记",
+      "original_date_label": "April 9, 1870",
+      "date_precision": "exact",
+      "location": "康科德 / 波士顿（马萨诸塞）",
+      "content_zh": "最亲爱的妈妈：明天我们这趟长途旅行就到头了（布雷斯特，法国），谢天谢地。一路总算顺当，我也比预想的撑得住。只是天天在船上无事可做，实在腻人。",
+      "content_orig": "DEAREST MARMEE,--To-morrow we come to our long journey's end [Brest, France], thank the Lord. It has been a good one on the whole, and I have got along as well as I expected.",
+      "inference_basis": ""
+    },
+    {
+      "id": "alcott-1870-04-14",
+      "week_key": "1870-04-W2",
+      "month_week": "04-W2",
+      "continent": "americas",
+      "author": "露易莎·梅·奥尔科特 (Louisa May Alcott)",
+      "work_title": "Her Life, Letters, and Journals / 生平、书信与日记",
+      "original_date_label": "April 14, 1870",
+      "date_precision": "exact",
+      "location": "康科德 / 波士顿（马萨诸塞）",
+      "content_zh": "最亲爱的妈妈：在陆地上歇了一天一宿，心神略定，就立刻给您涂几笔——我打算手头总留着一封信，写完一封便寄一封。",
+      "content_orig": "DEAREST MARMEE,--Having got our \"poise\" a bit by a day and night on land, I begin at once to scribble to you, as I mean to keep a letter on hand all the time, and send them off as fast as th",
+      "inference_basis": ""
+    },
+    {
+      "id": "zeng-1870-06-02",
+      "week_key": "1870-06-W1",
+      "month_week": "06-W1",
+      "continent": "asia",
+      "author": "曾国藩",
+      "work_title": "曾国藩日记",
+      "original_date_label": "同治九年五月初四日（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "安庆 / 金陵 / 京师（湘军营次与直隶任所）",
+      "content_zh": "饭后诊脉闲谈，清理文书，读《国朝文录》，小睡半时。巳刻黄静轩来久谈，劝我静坐凝神、目光内视丹田（脐下气穴），还举四句要诀：「但凝空心，不凝住心；但灭动心，不灭照心。」我说这与朱子「致中和」一节的注也相通。午后闭目静坐，学内视之法。",
+      "content_orig": "早飯後診脈一談。清理文件，閱《國朝文錄》。小睡半時。巳刻，黃靜軒來久談，勸我靜坐凝神，以目光內視丹田，因舉四語要決曰：「但凝空心，不凝住心；但滅動心，不滅照心。」又稱二語曰：「未死先學死，有生即殺生。」有生謂妄念初生，殺生謂立予鏟除也。又謂此與孟子「勿忘勿助」之功相通。吾謂與朱子「致中和」一節之注亦相通。中飯後閱本日信件，核題奏稿件。閉目靜坐，學內視之法。閱《國朝文錄》。",
+      "inference_basis": ""
+    },
+    {
+      "id": "zeng-1870-10-20",
+      "week_key": "1870-10-W3",
+      "month_week": "10-W3",
+      "continent": "asia",
+      "author": "曾国藩",
+      "work_title": "曾国藩日记",
+      "original_date_label": "同治九年九月廿六日（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "安庆 / 金陵 / 京师（湘军营次与直隶任所）",
+      "content_zh": "寅初三刻即起。卯初到内务府朝房，与军机沈经笙、李兰生、文博川先后一谈，又见恭王一面。巳正叫起，入乾清门内、养心殿外军机坐处少候；巳正三刻入养心殿东间，叩谒皇太后、皇上圣安，叩头谢恩。西太后问：「尔何日自天津起程？」答：「二十三日自天津起程。」问：「天津正凶曾已正法否？」答：「未行刑。」",
+      "content_orig": "早，於寅初三刻即起。黃正二刻自寓起行，大轎至東華門，換坐小轎至景運門。卯初至內務府朝房，與軍機沈經笙、李蘭生、文博川先後一談。旋與恭王一面，即退至東路九卿朝房，與黃恕皆等久談。巳正叫起，因入乾清門內，養心殿之外軍機坐處一坐。巳正三刻入養心殿之東間，叩謁皇太后、皇上聖安，旋即叩頭恭謝天恩。 西太后問曰：「爾何日自天津起程？」 對：「二十三日自天津起程。",
+      "inference_basis": ""
+    }
+  ]
+}

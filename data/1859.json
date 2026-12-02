@@ -1,0 +1,19 @@
+{
+  "year": 1859,
+  "entries": [
+    {
+      "id": "victoria-1859-09-14",
+      "week_key": "1859-09-W2",
+      "month_week": "09-W2",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "September 14, 1859.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "最亲爱的阿尔伯特要在一点动身去阿伯丁，主持英国科学促进会的会议，我心里十分怅然。",
+      "content_orig": "I felt very low-spirited at my dearest Albert having to leave at one o’clock for _Aberdeen_, to preside at the meeting of the British Association.",
+      "inference_basis": ""
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "year": 1852,
+  "entries": [
+    {
+      "id": "victoria-1852-09-10",
+      "week_key": "1852-09-W2",
+      "month_week": "09-W2",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "September 10, 1852.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "六点一刻，我们穿晨礼服（不是普通晨衣，而是「早餐会」上穿的那一种）用膳，七点动身去科里穆尔齐，赴一场露天火炬舞会。",
+      "content_orig": "We dined at a quarter-past six o’clock in morning gowns, (not ordinary ones, but such as are worn at a “breakfast,”) and at seven started for _Corriemulzie_, for a _torch-light ball_ in the ",
+      "inference_basis": ""
+    }
+  ]
+}

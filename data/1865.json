@@ -1,0 +1,61 @@
+{
+  "year": 1865,
+  "entries": [
+    {
+      "id": "chesnut-1865-02-16",
+      "week_key": "1865-02-W3",
+      "month_week": "02-W3",
+      "continent": "americas",
+      "author": "玛丽·博伊金·切斯纳特 (Mary Boykin Chesnut)",
+      "work_title": "A Diary from Dixie / 迪克西日记",
+      "original_date_label": "February 16, 1865",
+      "date_precision": "exact",
+      "location": "查尔斯顿 / 里士满 / 卡姆登（美国南部邦联）",
+      "content_zh": "——我的心境全然变了。亲爱的老伙计，这一叠粗黄的邦联土纸啊，又见到你了。",
+      "content_orig": "—A change has come o’er the spirit of my dream. Dear old quire of yellow, coarse, Confederate home-made paper, here you are again.",
+      "inference_basis": ""
+    },
+    {
+      "id": "zeng-1865-02-17",
+      "week_key": "1865-02-W3",
+      "month_week": "02-W3",
+      "continent": "asia",
+      "author": "曾国藩",
+      "work_title": "曾国藩日记",
+      "original_date_label": "同治四年正月廿二日（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "安庆 / 金陵 / 京师（湘军营次与直隶任所）",
+      "content_zh": "饭后清理文书。见客，坐见四次、立见一次，一局围棋。读《说文》十页，核科房批稿。午正请客，蒋子良等，申初才散。夜里又见首府一次，读《经文世编》十余首，想选入《鸣原堂》，竟无一称意。二更后温韩文数首，朗诵之下若有所得。我往年慕古文之美，约举八言：阳刚之美曰雄、直、怪、丽，阴柔之美曰茹、远、洁、适。",
+      "content_orig": "早飯後清理文件。旋見客，坐見者四次，立見者一次。圍棋一局。閱《說文》十葉，核科房批稿，又坐見者一次。午正請客，蔣子良等，申初散。莫子偲來一坐，閱本日文件。旋又見客，坐見者二次。說話太多，疲乏之至。傍夕小睡。夜又見首府一次，閱《經文世編》十餘首，將選入「鳴原堂」，無稱意者。二更後溫韓文數首，朗誦，若有所得。",
+      "inference_basis": ""
+    },
+    {
+      "id": "chesnut-1865-03-21",
+      "week_key": "1865-03-W3",
+      "month_week": "03-W3",
+      "continent": "americas",
+      "author": "玛丽·博伊金·切斯纳特 (Mary Boykin Chesnut)",
+      "work_title": "A Diary from Dixie / 迪克西日记",
+      "original_date_label": "March 21, 1865",
+      "date_precision": "exact",
+      "location": "查尔斯顿 / 里士满 / 卡姆登（美国南部邦联）",
+      "content_zh": "——又搬了一回家。奥格登上尉来接我；出色的蔡尔兹始终可靠到底。他真是世上最厚道的人。",
+      "content_orig": "—Another flitting has occurred. Captain Ogden came for me; the splendid Childs was true as steel to the last. Surely he is the kindest of men.",
+      "inference_basis": ""
+    },
+    {
+      "id": "dawson-1865-04-19",
+      "week_key": "1865-04-W3",
+      "month_week": "04-W3",
+      "continent": "americas",
+      "author": "萨拉·摩根·道森 (Sarah Morgan Dawson)",
+      "work_title": "A Confederate Girl's Diary / 一个邦联少女的日记",
+      "original_date_label": "April 19, 1865",
+      "date_precision": "exact",
+      "location": "巴吞鲁日（路易斯安那）",
+      "content_zh": "「万物都被从我们手里夺走，化作那可怖的过去的一部分。」……十三日礼拜四，传来了九日李将军率军投降的噩耗。",
+      "content_orig": "\"All things are taken from us, and become portions and parcels of the dreadful pasts.\"... Thursday the 13th came the dreadful tidings of the surrender of Lee and his army on the 9th.",
+      "inference_basis": ""
+    }
+  ]
+}

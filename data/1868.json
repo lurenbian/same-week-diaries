@@ -1,0 +1,47 @@
+{
+  "year": 1868,
+  "entries": [
+    {
+      "id": "muir-gulf-1868-01-16",
+      "week_key": "1868-01-W3",
+      "month_week": "01-W3",
+      "continent": "americas",
+      "author": "约翰·缪尔 (John Muir)",
+      "work_title": "A Thousand-Mile Walk to the Gulf / 走向墨西哥湾的千里徒步",
+      "original_date_label": "January 16, 1868",
+      "date_precision": "exact",
+      "location": "肯塔基—佛罗里达（徒步途中）",
+      "content_zh": "到此之后这几日，太阳多半无云升起，把浓稠的金光倾泻一两个时辰。",
+      "content_orig": "During the few days since our arrival the sun usually has risen unclouded, pouring down pure gold, rich and dense, for one or two hours.",
+      "inference_basis": ""
+    },
+    {
+      "id": "zeng-1868-02-10",
+      "week_key": "1868-02-W2",
+      "month_week": "02-W2",
+      "continent": "asia",
+      "author": "曾国藩",
+      "work_title": "曾国藩日记",
+      "original_date_label": "同治七年正月十七日（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "安庆 / 金陵 / 京师（湘军营次与直隶任所）",
+      "content_zh": "饭后清理文书。见客，立见三次、坐见两次，习字一纸，核对各拓片。专差发出年终密考等折。下两局围棋，读苏诗七律十二页。午正出门拜客三家。夜读《课子随笔》，大抵兴家之道不外内外勤俭、兄弟和睦、子弟谦谨。",
+      "content_orig": "早飯後清理文件。見客，立見者三次，坐見者二次。習字一紙，核對各拓片。專差發年終密考等摺。圍棋二局。閱蘇詩七律十二葉。午正出門，拜客三家。至竹如處一談，至春織造處赴宴，申正歸閱本日文件。至幕府一談。摺差自京歸，接京信多件。閱十二月邸鈔，核批槁各簿。四點睡，三更成寐，四更未醒。 是日閱張清恪之子張懿敬公師載所輯《課子隨筆》，皆節抄古人家訓名言。",
+      "inference_basis": ""
+    },
+    {
+      "id": "zeng-1868-03-08",
+      "week_key": "1868-03-W2",
+      "month_week": "03-W2",
+      "continent": "asia",
+      "author": "曾国藩",
+      "work_title": "曾国藩日记",
+      "original_date_label": "同治七年二月十五日（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "安庆 / 金陵 / 京师（湘军营次与直隶任所）",
+      "content_zh": "天未亮到大程子祠主祭，祭毕回署。饭后清理文书，见客两次，雪琴（彭玉麟）坐了很久。习字一纸，两局围棋，批校杜诗到未正共十二页。心绪憧憧，如有所失。想人生苦在不知足；方望溪说汉文帝终身常自觉不胜天子之任，最善形容古人心曲。",
+      "content_orig": "未黎明，至大程子祠主祭，祭畢回署。早飯後清理文件。見客，坐見者二次，雪琴坐甚久。習字一紙。圍棋二局。批校杜詩至未正畢，凡十二葉。中飯後清理文件。至後園一覽。寫對聯五付、挂屏二幅，約二百字。申正核批稿各簿。傍夕小睡。夜校訂水師未盡事宜一條，將本轅人員斟酌補缺畢。二更後核信稿各件。 心緒憧憧，如有所失。",
+      "inference_basis": ""
+    }
+  ]
+}

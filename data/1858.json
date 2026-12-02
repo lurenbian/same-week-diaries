@@ -1,0 +1,19 @@
+{
+  "year": 1858,
+  "entries": [
+    {
+      "id": "victoria-1858-09-18",
+      "week_key": "1858-09-W3",
+      "month_week": "09-W3",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "September 18, 1858.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "唉，最后一天了！起床时天气看着全无指望，万物皆白，积雪至少一寸，且自昨夜起一直下得很大。",
+      "content_orig": "Alas! the last day! When we got up the weather seemed very hopeless. Everything was white with snow, which lay, at least, an inch on the ground, and it continued snowing heavily, as it had d",
+      "inference_basis": ""
+    }
+  ]
+}

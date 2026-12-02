@@ -1,0 +1,61 @@
+{
+  "year": 1890,
+  "entries": [
+    {
+      "id": "xue-1890-01-31",
+      "week_key": "1890-01-W4",
+      "month_week": "01-W4",
+      "continent": "asia",
+      "author": "薛福成",
+      "work_title": "出使英法义比四国日记",
+      "original_date_label": "光緒十六年庚寅正月十一日記（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "伦敦 / 巴黎（清廷驻欧使馆）",
+      "content_zh": "光绪十五年四月，福成奉出使英法义比四国之命。五月二十一日陛辞请训，并奏准赏假两月省墓。六月初一日出都，道出津沪，皆略作勾留，二十三日始抵苏州。当时无锡无房可居，眷属暂寓苏州。正拟十月初旬出洋，疟疾却骤然发作。",
+      "content_orig": "光緒十五年四月，福成奉出使英法義比四國之命。五月二十一日陛辭請訓，並奏准賞假兩月省墓。六月初一日出都，道出津滬，皆小作句留，二十三日始抵蘇垣。是時，因無錫無房屋可居，故眷屬暫寓蘇垣也。而伯兄撫屏，因中風不語，已奏請開副都御史缺，亦於五月杪出都，六月十五日抵無錫。福成於二十八日回錫，則伯兄病已革矣；七月初二日，遂至不起。趕為料理喪葬事宜，並至仁村寺頭各鄉省墓，以九月杪蕆事。",
+      "inference_basis": ""
+    },
+    {
+      "id": "xue-1890-04-19",
+      "week_key": "1890-04-W3",
+      "month_week": "04-W3",
+      "continent": "asia",
+      "author": "薛福成",
+      "work_title": "出使英法义比四国日记",
+      "original_date_label": "光緒十六年庚寅三月庚午朔記（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "伦敦 / 巴黎（清廷驻欧使馆）",
+      "content_zh": "日耳曼各邦的兵权、饷权、用人之权，近几年已被德皇、德相设法收尽。各邦兵政都由德方派武员经理；关税则设统关，名义上「总收分给」，如今用以支给兵饷吏俸，也由德人经手。各邦旧王已无事可做，不过在柏林议院当议员、食王爵之俸。",
+      "content_orig": "日耳曼各國兵權、餉權、用人之權，近數年來已被德皇、德相設法收盡。其各國兵政，皆由德派武員經理。關稅則由德設統關，始名為總收分給；今則用以支給兵餉吏俸，亦由德為之經理。其用人，則由議院議之而德國核定之。各國舊王皆已無事，不過在柏林議院為議員，食王爵之俸。惟巴華里國，即通商條約之拜晏國，向稱強大，尚未盡削其權。許其自派公使往駐各國，各國亦可派公使往駐其都。",
+      "inference_basis": ""
+    },
+    {
+      "id": "xue-1890-07-07",
+      "week_key": "1890-07-W1",
+      "month_week": "07-W1",
+      "continent": "asia",
+      "author": "薛福成",
+      "work_title": "出使英法义比四国日记",
+      "original_date_label": "光緒十六年庚寅五月二十一日記（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "伦敦 / 巴黎（清廷驻欧使馆）",
+      "content_zh": "英御前大臣奉君主之谕，三日前请我赴白金汉宫观跳舞会，我因事忙未往。是日又请各国公使至圣詹姆斯宫赴朝绅会，我去了。有位曾游历中国天山的英国官，给我讲天山诸岭：风云几绝，路径难通，高处二千余丈，支岭皆由此而分。",
+      "content_orig": "英御前大臣奉君主諭，於前三日請余赴伯金韓模宮觀跳舞會，余因事冗未往。是日復請各國公使至森哲模斯宮赴朝紳會，余往會焉。英官有曾遊歷中國之天山者，為余述天山諸嶺，風雲幾絕，路徑難通。高處有二千餘丈，支嶺皆由此而分。嶺下有洞，澗多大水。嶺頂有雪，積而不化。嶺如壁立，澗中有金。珍禽奇獸，不一而足。 二十二日記 總理衙門來函云： 接巴西國外政布大臣照稱：“巴西向為君主之國。",
+      "inference_basis": ""
+    },
+    {
+      "id": "pretyman-1890-12-27",
+      "week_key": "1890-12-W4",
+      "month_week": "12-W4",
+      "continent": "europe",
+      "author": "赫伯特·爱德华·普雷蒂曼 (H. E. Pretyman)",
+      "work_title": "Journal of an Expedition to the Kittar Mountains / 基塔尔山远征日记",
+      "original_date_label": "December 27, 1890",
+      "date_precision": "exact",
+      "location": "尼罗河—红海之间（英国远征队）",
+      "content_zh": "亲爱的父亲：我们昨夜才到，因威尼斯大雾误了「国泰号」船期，到亚历山大港晚了三十六小时。一路风浪很大，我难受得厉害……",
+      "content_orig": "MY DEAR FATHER, We arrived here last night only, having reached Alexandria thirty-six hours late, owing to a fog in Venice which delayed the “Cathay.",
+      "inference_basis": ""
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "year": 1853,
+  "entries": [
+    {
+      "id": "victoria-1853-09-28",
+      "week_key": "1853-09-W4",
+      "month_week": "09-W4",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "September 28, 1853.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "清晨天色尚好，可十点半出门散步时下起雨来，不久便倾盆不止。",
+      "content_orig": "A fine morning early, but when we walked out at half-past ten o’clock it began raining, and soon poured down without ceasing.",
+      "inference_basis": ""
+    }
+  ]
+}

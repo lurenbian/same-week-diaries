@@ -1,0 +1,61 @@
+{
+  "year": 1898,
+  "entries": [
+    {
+      "id": "ao-50406_-1898-12-20",
+      "week_key": "1898-12-W3",
+      "month_week": "12-W3",
+      "continent": "asia",
+      "author": "正冈子规",
+      "work_title": "云之日记",
+      "original_date_label": "1898年12月二十日",
+      "date_precision": "exact",
+      "location": "东京（上野）",
+      "content_zh": "在院里烧落叶。有人说风吹着危险。让人拉开纸门（障子）一看，天上无云。",
+      "content_orig": "庭に落葉を焚く。風吹いてあぶなしといふ。障子あけさせて見るに雲なし。",
+      "inference_basis": ""
+    },
+    {
+      "id": "ao-50406_-1898-12-22",
+      "week_key": "1898-12-W3",
+      "month_week": "12-W3",
+      "continent": "asia",
+      "author": "正冈子规",
+      "work_title": "云之日记",
+      "original_date_label": "1898年12月廿二日",
+      "date_precision": "exact",
+      "location": "东京（上野）",
+      "content_zh": "雪云终于酿出雪来，疏疏落落直落进夜里。虚舟用包袱裹了只鸭子送来，放在水盆里浮着，搁在屋内。",
+      "content_orig": "雪雲終に雪を醸してちらちらと夜に入る。虚舟鴨を風呂敷に包みて持て来る。盥に浮かせて室内に置く。",
+      "inference_basis": ""
+    },
+    {
+      "id": "ao-50406_-1898-12-23",
+      "week_key": "1898-12-W3",
+      "month_week": "12-W3",
+      "continent": "asia",
+      "author": "正冈子规",
+      "work_title": "云之日记",
+      "original_date_label": "1898年12月廿三日",
+      "date_precision": "exact",
+      "location": "东京（上野）",
+      "content_zh": "雪还留在院里，青空之上一只鸢（老鹰）冻得瑟缩。",
+      "content_orig": "雪は庭に残りて緑なる空に鳶一羽寒げなり。",
+      "inference_basis": ""
+    },
+    {
+      "id": "ao-50406_-1898-12-24",
+      "week_key": "1898-12-W4",
+      "month_week": "12-W4",
+      "continent": "asia",
+      "author": "正冈子规",
+      "work_title": "云之日记",
+      "original_date_label": "1898年12月廿四日",
+      "date_precision": "exact",
+      "location": "东京（上野）",
+      "content_zh": "寒气透骨。朝日淡淡照上南窗，忽又阴了。午后日影明朗。开了个芜村忌（纪念俳人芜村）小会。今天鸭子的脾气格外好。",
+      "content_orig": "寒さ骨に透る。朝日薄く南窓を射、忽ちまた陰る。午後日影朗かなり。蕪村忌小会。今日は鴨の機嫌殊に好し。",
+      "inference_basis": ""
+    }
+  ]
+}

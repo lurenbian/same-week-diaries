@@ -1,0 +1,61 @@
+{
+  "year": 1867,
+  "entries": [
+    {
+      "id": "muir-gulf-1867-09-03",
+      "week_key": "1867-09-W1",
+      "month_week": "09-W1",
+      "continent": "americas",
+      "author": "约翰·缪尔 (John Muir)",
+      "work_title": "A Thousand-Mile Walk to the Gulf / 走向墨西哥湾的千里徒步",
+      "original_date_label": "September 3, 1867",
+      "date_precision": "exact",
+      "location": "肯塔基—佛罗里达（徒步途中）",
+      "content_zh": "从阁楼卧房的尘土与污秽里逃出来，走进光辉的森林。这一带我尝过的溪水、井水都是咸的，盐河也快干了。",
+      "content_orig": "Escaped from the dust and squalor of my garret bedroom to the glorious forest. All the streams that I tasted hereabouts are salty and so are the wells. Salt River was nearly dry.",
+      "inference_basis": ""
+    },
+    {
+      "id": "muir-gulf-1867-09-04",
+      "week_key": "1867-09-W1",
+      "month_week": "09-W1",
+      "continent": "americas",
+      "author": "约翰·缪尔 (John Muir)",
+      "work_title": "A Thousand-Mile Walk to the Gulf / 走向墨西哥湾的千里徒步",
+      "original_date_label": "September 4, 1867",
+      "date_precision": "exact",
+      "location": "肯塔基—佛罗里达（徒步途中）",
+      "content_zh": "太阳刚给山顶镀上金，我就被一阵鸟的警叫唤醒——我惊动了它们藏在榛丛里的窝。",
+      "content_orig": "The sun was gilding the hill-tops when I was awakened by the alarm notes of birds whose dwelling in a hazel thicket I had disturbed.",
+      "inference_basis": ""
+    },
+    {
+      "id": "muir-gulf-1867-09-05",
+      "week_key": "1867-09-W1",
+      "month_week": "09-W1",
+      "continent": "americas",
+      "author": "约翰·缪尔 (John Muir)",
+      "work_title": "A Thousand-Mile Walk to the Gulf / 走向墨西哥湾的千里徒步",
+      "original_date_label": "September 5, 1867",
+      "date_precision": "exact",
+      "location": "肯塔基—佛罗里达（徒步途中）",
+      "content_zh": "今晨头顶没有鸟、没有花，也没有一棵可亲的树，只有阁楼的破烂和灰尘。我又逃进林子，走到了洞穴地带。",
+      "content_orig": "No bird or flower or friendly tree above me this morning; only squalid garret rubbish and dust. Escaped to the woods. Came to the region of caves.",
+      "inference_basis": ""
+    },
+    {
+      "id": "muir-gulf-1867-09-06",
+      "week_key": "1867-09-W1",
+      "month_week": "09-W1",
+      "continent": "americas",
+      "author": "约翰·缪尔 (John Muir)",
+      "work_title": "A Thousand-Mile Walk to the Gulf / 走向墨西哥湾的千里徒步",
+      "original_date_label": "September 6, 1867",
+      "date_precision": "exact",
+      "location": "肯塔基—佛罗里达（徒步途中）",
+      "content_zh": "趁着第一声鸟鸣动身，指望天黑前见到大猛犸洞（肯塔基溶洞）。路上赶上一个赶牛车的老黑人。",
+      "content_orig": "Started at the earliest bird song in hopes of seeing the great Mammoth Cave before evening. Overtook an old negro driving an ox team.",
+      "inference_basis": ""
+    }
+  ]
+}

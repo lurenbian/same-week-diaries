@@ -1,0 +1,19 @@
+{
+  "year": 1844,
+  "entries": [
+    {
+      "id": "victoria-1844-09-09",
+      "week_key": "1844-09-W2",
+      "month_week": "09-W2",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "Monday, September 9, 1844.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "差一刻六点起身，用了早饭。妈妈来道别，爱丽丝和宝宝也被抱进来，可怜的小东西们来跟我们说再见。",
+      "content_orig": "We got up at a quarter to six o’clock. We breakfasted. Mama came to take leave of us; Alice and the baby[10] were brought in, poor little things, to wish us “good-by.",
+      "inference_basis": ""
+    }
+  ]
+}

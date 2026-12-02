@@ -1,0 +1,61 @@
+{
+  "year": 1897,
+  "entries": [
+    {
+      "id": "tolstoy-1897-04-12",
+      "week_key": "1897-04-W2",
+      "month_week": "04-W2",
+      "continent": "europe",
+      "author": "列夫·托尔斯泰 (Leo Tolstoy)",
+      "work_title": "The Journal of Leo Tolstoi / 托尔斯泰日记（第一卷 1895–1899）",
+      "original_date_label": "April 12, 1897",
+      "date_precision": "exact",
+      "location": "亚斯纳亚波利亚纳 / 莫斯科（俄国）",
+      "content_zh": "这段时间里的大事，是杜霍博尔派（俄国拒服兵役教派）信徒到来、为他们移居海外奔走，以及布拉什宁之死。所做之事：《迦太基必须毁灭》与《哈吉穆拉特》。写得……",
+      "content_orig": "Among the events during this time was the arrival of the Dukhobors,[300] the cares for their emigration, the death of Brashnin.",
+      "inference_basis": ""
+    },
+    {
+      "id": "weng-1897-04-28",
+      "week_key": "1897-04-W4",
+      "month_week": "04-W4",
+      "continent": "asia",
+      "author": "翁同龢",
+      "work_title": "翁同龢日记",
+      "original_date_label": "光緒二十三年年 三月廿七日（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "北京（京师）",
+      "content_zh": "谭敬甫中丞（中丞：巡抚）来谈。此人拘谨，是个守礼法之士，从前我不了解他。",
+      "content_orig": "譚敬甫中丞來談。此人拘謹，蓋禮法之士，從前不知。",
+      "inference_basis": ""
+    },
+    {
+      "id": "tolstoy-1897-05-04",
+      "week_key": "1897-05-W1",
+      "month_week": "05-W1",
+      "continent": "europe",
+      "author": "列夫·托尔斯泰 (Leo Tolstoy)",
+      "work_title": "The Journal of Leo Tolstoi / 托尔斯泰日记（第一卷 1895–1899）",
+      "original_date_label": "May 4, 1897",
+      "date_precision": "exact",
+      "location": "亚斯纳亚波利亚纳 / 莫斯科（俄国）",
+      "content_zh": "昨天满屋子客人：楚里科夫一家、伊林斯卡娅夫人、斯塔霍维奇。整整一天什么也没做。早上给切尔科夫写了信，又给……",
+      "content_orig": "Yesterday there was a whole house full of guests: The Tsurikovs, Mme. Ilinsky,[308] Stakhovich. I have done nothing during the day.",
+      "inference_basis": ""
+    },
+    {
+      "id": "tolstoy-1897-05-05",
+      "week_key": "1897-05-W2",
+      "month_week": "05-W2",
+      "continent": "europe",
+      "author": "列夫·托尔斯泰 (Leo Tolstoy)",
+      "work_title": "The Journal of Leo Tolstoi / 托尔斯泰日记（第一卷 1895–1899）",
+      "original_date_label": "To-day, May 9, 1897. Grinevka.（据正文内自署日期校正）",
+      "date_precision": "exact",
+      "location": "亚斯纳亚波利亚纳 / 莫斯科（俄国）",
+      "content_zh": "——今日，五月九日，格里涅夫卡。这几日来了客人：玛莎、瓦里娅。我天天出门去办施粥所（赈饥粥厂）。什么也没写。觉得身子发虚。",
+      "content_orig": "_To-day May 9. Grinevka._ During these days we had visitors: Masha, Varia. I go every day somewhere to open a soup-kitchen. I am not writing at all. I feel weak.",
+      "inference_basis": ""
+    }
+  ]
+}

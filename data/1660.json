@@ -1,0 +1,89 @@
+{
+  "year": 1660,
+  "entries": [
+    {
+      "id": "pepys-1660-01-02",
+      "week_key": "1660-01-W1",
+      "month_week": "01-W1",
+      "continent": "europe",
+      "author": "塞缪尔·佩皮斯 (Samuel Pepys)",
+      "work_title": "The Diary of Samuel Pepys / 佩皮斯日记",
+      "original_date_label": "January 2, 1660 (N.S.)",
+      "date_precision": "exact",
+      "location": "伦敦（威斯敏斯特 / 海军部）",
+      "content_zh": "二日。早晨出门之前，老伊斯特给我送来一打萨克酒（白葡萄酒），我赏了他一先令作跑腿钱。",
+      "content_orig": "2nd. In the morning before I went forth old East brought me a dozen of bottles of sack, and I gave him a shilling for his pains. Then I went to Mr.",
+      "inference_basis": ""
+    },
+    {
+      "id": "pepys-1660-01-03",
+      "week_key": "1660-01-W1",
+      "month_week": "01-W1",
+      "continent": "europe",
+      "author": "塞缪尔·佩皮斯 (Samuel Pepys)",
+      "work_title": "The Diary of Samuel Pepys / 佩皮斯日记",
+      "original_date_label": "January 3, 1660 (N.S.)",
+      "date_precision": "exact",
+      "location": "伦敦（威斯敏斯特 / 海军部）",
+      "content_zh": "三日。清早出门，正值大霜冻，我步行到特纳太太家去。",
+      "content_orig": "3rd. I went out in the morning, it being a great frost, and walked to Mrs. Turner's [Jane, daughter of John Pepys of South Creake, Norfolk, married to John Turner, Sergeant-at-law, Recorder ",
+      "inference_basis": ""
+    },
+    {
+      "id": "pepys-1660-01-04",
+      "week_key": "1660-01-W1",
+      "month_week": "01-W1",
+      "continent": "europe",
+      "author": "塞缪尔·佩皮斯 (Samuel Pepys)",
+      "work_title": "The Diary of Samuel Pepys / 佩皮斯日记",
+      "original_date_label": "January 4, 1660 (N.S.)",
+      "date_precision": "exact",
+      "location": "伦敦（威斯敏斯特 / 海军部）",
+      "content_zh": "四日。范利先生一早就来了——此人便是我当时的房东。",
+      "content_orig": "4th. Early came Mr. Vanly--[Mr Vanley appears to have been Pepys's landlord; he is mentioned again in the Diary on September 20th, 1660.",
+      "inference_basis": ""
+    },
+    {
+      "id": "pepys-1660-01-05",
+      "week_key": "1660-01-W1",
+      "month_week": "01-W1",
+      "continent": "europe",
+      "author": "塞缪尔·佩皮斯 (Samuel Pepys)",
+      "work_title": "The Diary of Samuel Pepys / 佩皮斯日记",
+      "original_date_label": "January 5, 1660 (N.S.)",
+      "date_precision": "exact",
+      "location": "伦敦（威斯敏斯特 / 海军部）",
+      "content_zh": "五日。我到办公房，满以为消费税署会再把钱送来，却一文未到，只答应下午送来。中午在勋爵寓所同谢普利先生吃饭。",
+      "content_orig": "5th. I went to my office, where the money was again expected from the Excise office, but none brought, but was promised to be sent this afternoon. I dined with Mr.",
+      "inference_basis": ""
+    },
+    {
+      "id": "pepys-1660-01-06",
+      "week_key": "1660-01-W1",
+      "month_week": "01-W1",
+      "continent": "europe",
+      "author": "塞缪尔·佩皮斯 (Samuel Pepys)",
+      "work_title": "The Diary of Samuel Pepys / 佩皮斯日记",
+      "original_date_label": "January 6, 1660 (N.S.)",
+      "date_precision": "exact",
+      "location": "伦敦（威斯敏斯特 / 海军部）",
+      "content_zh": "六日。今晨我与谢普利先生在哈珀太太家吃早饭，舍弟约翰也在一处。",
+      "content_orig": "6th. This morning Mr. Sheply and I did eat our breakfast at Mrs. Harper's, (my brother John' being with me,) [John Pepys was born in 1641, and his brother Samuel took great interest in his w",
+      "inference_basis": ""
+    },
+    {
+      "id": "pepys-1660-01-07",
+      "week_key": "1660-01-W1",
+      "month_week": "01-W1",
+      "continent": "europe",
+      "author": "塞缪尔·佩皮斯 (Samuel Pepys)",
+      "work_title": "The Diary of Samuel Pepys / 佩皮斯日记",
+      "original_date_label": "January 7, 1660 (N.S.)",
+      "date_precision": "exact",
+      "location": "伦敦（威斯敏斯特 / 海军部）",
+      "content_zh": "七日。正在办公房收遗嘱检验的款项，特纳太太、西奥、莫里斯夫人和乔伊斯进来了；办完公事，我把她们带回自己家里。",
+      "content_orig": "7th. At my office as I was receiving money of the probate of wills, in came Mrs. Turner, Theoph., Madame Morrice, and Joyce, and after I had done I took them home to my house and Mr.",
+      "inference_basis": ""
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "year": 1860,
+  "entries": [
+    {
+      "id": "zeng-1860-05-01",
+      "week_key": "1860-05-W1",
+      "month_week": "05-W1",
+      "continent": "asia",
+      "author": "曾国藩",
+      "work_title": "曾国藩日记",
+      "original_date_label": "咸豐十年閏三月十一日（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "安庆 / 金陵 / 京师（湘军营次与直隶任所）",
+      "content_zh": "黎明出营巡视墙垒。饭后清理文书，写胡中丞、彭雪琴、左季高（左宗棠）三封信，见客三次，读《后汉书》李云、刘瑜诸传。近来眼蒙不敢多看书，天又长，申刻以后只在室中徘徊。想到天下稍有些才智的人，总想有所表现以自别于众人：好胜如此，好名亦如此。",
+      "content_orig": "黎明，出巡視營牆。飯後清理文件，寫胡中丞信、彭雪琴信、左季高信，見客三次，閱《後漢書》李雲、劉瑜、謝弼傳，虞詡、傅燮、蓋勛、臧洪傳。中飯後閱《張衡傳》九葉，未畢。日內因眼蒙，不敢多看書。天氣甚長，申刻以後，但在室內徘徊。酉正躍坐。念天下之稍有才智者，必思有所表見以自旌異於人。好勝者此也，好名者亦此也。同當兵勇，則思於兵勇中翹然而出其類；同當長夫，則思於長夫中翹然而出其類；",
+      "inference_basis": ""
+    },
+    {
+      "id": "victoria-1860-09-04",
+      "week_key": "1860-09-W1",
+      "month_week": "09-W1",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "Hotel Grantown, Tuesday, September 4, 1860.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "今晚结束了一次极有意思的巡游归来，且把一日之事记下：七点半在自己房里用早饭，八点稍过便从巴尔莫勒尔动身……",
+      "content_orig": "Arrived this evening after a most interesting tour; I will recount the events of the day. Breakfasted at _Balmoral_ in our own room at half-past seven o’clock, and started at eight or a litt",
+      "inference_basis": ""
+    },
+    {
+      "id": "alcott-1860-09-17",
+      "week_key": "1860-09-W3",
+      "month_week": "09-W3",
+      "continent": "americas",
+      "author": "露易莎·梅·奥尔科特 (Louisa May Alcott)",
+      "work_title": "Her Life, Letters, and Journals / 生平、书信与日记",
+      "original_date_label": "Sept 17, 1860",
+      "date_precision": "exact",
+      "location": "康科德 / 波士顿（马萨诸塞）",
+      "content_zh": "亲爱的姑母：我把这看作母亲那句改坏了的俏皮话的实证——「把你的饼丢在水面上，多日之后它会抹着黄油回来」。",
+      "content_orig": "DEAR AUNTIE,--I consider this a practical illustration of one of Mother's naughty amended sayings, \"Cast your bread upon the waters, and after many days it will return buttered;",
+      "inference_basis": ""
+    },
+    {
+      "id": "chesnut-1860-11-08",
+      "week_key": "1860-11-W2",
+      "month_week": "11-W2",
+      "continent": "americas",
+      "author": "玛丽·博伊金·切斯纳特 (Mary Boykin Chesnut)",
+      "work_title": "A Diary from Dixie / 迪克西日记",
+      "original_date_label": "November 8, 1860",
+      "date_precision": "exact",
+      "location": "查尔斯顿 / 里士满 / 卡姆登（美国南部邦联）",
+      "content_zh": "——昨日在火车上，快到费南迪纳时，一个女人喊了句：「这下可定局了。」坦尼碰碰我肩膀说：「林肯当选了。」「你怎么知道？」「那边那个人有电报。」车厢里群情鼎沸，人人同时开口。",
+      "content_orig": "—Yesterday on the train, just before we reached Fernandina, a woman called out: “That settles the hash.” Tanny touched me on the shoulder and said: “Lincoln’s elected.” “How do you know?",
+      "inference_basis": ""
+    }
+  ]
+}

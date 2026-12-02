@@ -1,0 +1,19 @@
+{
+  "year": 1848,
+  "entries": [
+    {
+      "id": "victoria-1848-09-08",
+      "week_key": "1848-09-W2",
+      "month_week": "09-W2",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "Balmoral, Friday, September 8, 1848.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "差一刻三点抵达巴尔莫勒尔。这是一座苏格兰旧式的小城堡，颇为可爱：前面有入画的塔楼和花园，背靠林木葱茏的山丘；屋后林地直下到迪河，四围群山环抱。",
+      "content_orig": "We arrived at _Balmoral_ at a quarter to three. It is a pretty little castle in the old Scottish style. There is a picturesque tower and garden in front, with a high wooded hill;",
+      "inference_basis": ""
+    }
+  ]
+}

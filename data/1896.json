@@ -1,0 +1,61 @@
+{
+  "year": 1896,
+  "entries": [
+    {
+      "id": "tolstoy-1896-02-19",
+      "week_key": "1896-02-W3",
+      "month_week": "02-W3",
+      "continent": "europe",
+      "author": "列夫·托尔斯泰 (Leo Tolstoy)",
+      "work_title": "The Journal of Leo Tolstoi / 托尔斯泰日记（第一卷 1895–1899）",
+      "original_date_label": "February 19, 1896",
+      "date_precision": "exact",
+      "location": "亚斯纳亚波利亚纳 / 莫斯科（俄国）",
+      "content_zh": "我依旧提不起劲，却也不焦躁。写了信，给每个人都写了。过了十二点，我要睡了。——今日，二月二十日，尼科利斯科耶。晚上七点。我仍是这般……",
+      "content_orig": "I am just as apathetic, but am not worried. Wrote letters. Wrote to every one. I am going to bed, it is past twelve. _To-day, Feb. 20, Nicholskoe._ Seven o’clock in the evening.",
+      "inference_basis": ""
+    },
+    {
+      "id": "tolstoy-1896-02-24",
+      "week_key": "1896-02-W4",
+      "month_week": "02-W4",
+      "continent": "europe",
+      "author": "列夫·托尔斯泰 (Leo Tolstoy)",
+      "work_title": "The Journal of Leo Tolstoi / 托尔斯泰日记（第一卷 1895–1899）",
+      "original_date_label": "February 24, 1896",
+      "date_precision": "exact",
+      "location": "亚斯纳亚波利亚纳 / 莫斯科（俄国）",
+      "content_zh": "今天起身时没精打采，午饭后又睡了过去。一点多去接骑马的人，回家吃饭。胃灼热倒压得住。傍晚出去走了走。",
+      "content_orig": "To-day I arose apathetic and fell asleep again right after luncheon. After one, I went to meet the riders. Came home, dined. Am struggling successfully with heart-burn.",
+      "inference_basis": ""
+    },
+    {
+      "id": "tolstoy-1896-02-25",
+      "week_key": "1896-02-W4",
+      "month_week": "02-W4",
+      "continent": "europe",
+      "author": "列夫·托尔斯泰 (Leo Tolstoy)",
+      "work_title": "The Journal of Leo Tolstoi / 托尔斯泰日记（第一卷 1895–1899）",
+      "original_date_label": "February 25, 1896",
+      "date_precision": "exact",
+      "location": "亚斯纳亚波利亚纳 / 莫斯科（俄国）",
+      "content_zh": "我还活着。写了一点，不像昨天那么顺。客人都走了。出去散步两回。在读亚里士多德。今天收到几封信……",
+      "content_orig": "I am alive. I have written a little--not as easily as yesterday. The guests have departed. Went for a walk twice. Am reading Aristotle. To-day I received letters ...",
+      "inference_basis": ""
+    },
+    {
+      "id": "weng-1896-05-25",
+      "week_key": "1896-05-W4",
+      "month_week": "05-W4",
+      "continent": "asia",
+      "author": "翁同龢",
+      "work_title": "翁同龢日记",
+      "original_date_label": "光緒二十二年年 四月十三日（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "北京（京师）",
+      "content_zh": "谭嗣同，号复生，行三，敬甫同年之子，江苏知府，三十二岁，通洋务，高视阔步，是世家子弟里桀骜的一位（原作「杰出」，戊戌政变后改为「桀傲」）。",
+      "content_orig": "譚嗣同，號復生，行三，敬甫同年子，江蘇知府，卅二歲，通洋務，高視闊步，世家子弟中桀傲者也。",
+      "inference_basis": ""
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "year": 1869,
+  "entries": [
+    {
+      "id": "alcott-1869-01-01",
+      "week_key": "1869-01-W1",
+      "month_week": "01-W1",
+      "continent": "americas",
+      "author": "露易莎·梅·奥尔科特 (Louisa May Alcott)",
+      "work_title": "Her Life, Letters, and Journals / 生平、书信与日记",
+      "original_date_label": "Jan 1, 1869",
+      "date_precision": "exact",
+      "location": "康科德 / 波士顿（马萨诸塞）",
+      "content_zh": "《小妇人》的成功不止于本国：书被译成法文、德文、荷兰文，在英国和欧陆也成了熟读之作。",
+      "content_orig": "The success of \"Little Women\" was not confined to this country. The book was translated into French, German, and Dutch, and has become familiarly known in England and on the Continent.",
+      "inference_basis": ""
+    },
+    {
+      "id": "zeng-1869-01-26",
+      "week_key": "1869-01-W4",
+      "month_week": "01-W4",
+      "continent": "asia",
+      "author": "曾国藩",
+      "work_title": "曾国藩日记",
+      "original_date_label": "同治七年十二月十四日（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "安庆 / 金陵 / 京师（湘军营次与直隶任所）",
+      "content_zh": "五更起身，寅正一刻。饭后趋朝。卯初二刻入景运门，到内务府朝房坐了坐，军机大臣李兰生（李鸿藻）、沈经笙（沈桂芬）先后来谈。巳正叫起（叫起：皇帝召见），奕公山带我入养心殿东间。皇上向西坐，皇太后在后面黄幔之内：慈安太后在南，慈禧太后在北。我进门跪奏：臣曾某恭请圣安；旋免冠叩头，叩谢天恩。",
+      "content_orig": "五更起，寅正一刻也。飯後趨朝。卯初二刻入景運門，至內務府朝房一坐。軍機大臣李蘭生鴻藻、沈經笙桂芬來一談。旋出迎候文博川祥、寶佩衡鋆，同入一談。旋出迎候恭親王。軍機會畢，又至東邊迎候御前大臣四人及敦王、孚王等。在九卿朝房久坐，會晤卿寺甚多。巳正叫起，奕公山帶領余入養心殿之東間。皇上向西坐，皇太后在後黃幔之內，慈安太后在南，慈禧太后在北。",
+      "inference_basis": ""
+    },
+    {
+      "id": "zeng-1869-01-27",
+      "week_key": "1869-01-W4",
+      "month_week": "01-W4",
+      "continent": "asia",
+      "author": "曾国藩",
+      "work_title": "曾国藩日记",
+      "original_date_label": "同治七年十二月十五日（农历，已换算公历）",
+      "date_precision": "exact",
+      "location": "安庆 / 金陵 / 京师（湘军营次与直隶任所）",
+      "content_zh": "黎明起身，饭后补写昨日日记。辰初三刻趋朝，在朝房晤旧友甚多。巳正叫起，六额驸带我入养心殿东间。太后问：「你造了几个轮船？」答：「造了一个，第二个正在造，未毕。」问：「有洋匠否？」答：「洋匠不过六七个，中国匠人很多。」问：「洋匠是哪国的？」答：「法国的，英国也有。」",
+      "content_orig": "黎明起。早飯後寫昨日日記。辰初三刻趨朝。在朝房晤舊友甚多。巳正叫起，六額附帶領入養心殿。余入東間門即叩頭，奏稱臣曾某叩謝天恩。起行數步，跪於墊上。 皇太后問：「你造了幾個輪船？」 對：「造了一個，第二個現在方造，未畢。」 問：「有洋匠否？」 對：「洋匠不過六七個，中國匠人甚多。」 問：「洋匠是那國的？」 對：「法國的。英國也有。」 問：「你的病好了？」 對：「好了些。",
+      "inference_basis": ""
+    },
+    {
+      "id": "muir-sierra-1869-06-03",
+      "week_key": "1869-06-W1",
+      "month_week": "06-W1",
+      "continent": "americas",
+      "author": "约翰·缪尔 (John Muir)",
+      "work_title": "My First Summer in the Sierra / 内华达山首个夏季",
+      "original_date_label": "June 3, 1869",
+      "date_precision": "exact",
+      "location": "内华达山脉（约塞米蒂）",
+      "content_zh": "今晨把干粮、营锅、毯子、植物压夹等等装上两匹马，羊群朝黄褐色的山麓走去，我们便在一片尘土里悠悠上路。",
+      "content_orig": "This morning provisions, camp-kettles, blankets, plant-press, etc., were packed on two horses, the flock headed for the tawny foothills, and away we sauntered in a cloud of dust: Mr.",
+      "inference_basis": ""
+    },
+    {
+      "id": "muir-sierra-1869-06-04",
+      "week_key": "1869-06-W1",
+      "month_week": "06-W1",
+      "continent": "americas",
+      "author": "约翰·缪尔 (John Muir)",
+      "work_title": "My First Summer in the Sierra / 内华达山首个夏季",
+      "original_date_label": "June 4, 1869",
+      "date_precision": "exact",
+      "location": "内华达山脉（约塞米蒂）",
+      "content_zh": "天一亮营地就动了起来：咖啡、咸肉、豆子算是早饭，接着飞快洗碗、打包。日出前后，羊叫声四起。",
+      "content_orig": "The camp was astir at daybreak; coffee, bacon, and beans formed the breakfast, followed by quick dish-washing and packing. A general bleating began about sunrise.",
+      "inference_basis": ""
+    }
+  ]
+}

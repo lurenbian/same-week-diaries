@@ -1,0 +1,19 @@
+{
+  "year": 1842,
+  "entries": [
+    {
+      "id": "victoria-1842-08-29",
+      "week_key": "1842-08-W4",
+      "month_week": "08-W4",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "On Board the Royal George Yacht, Monday, August 29, 1842.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "清晨五点，我们离开温莎堡去赶火车，诺福克公爵夫人、玛蒂尔达·佩吉特小姐、韦米斯将军、布弗里上校和安森先生随行。",
+      "content_orig": "At five o’clock in the morning we left _Windsor_ for the railroad, the Duchess of Norfolk, Miss Matilda Paget, General Wemyss, Colonel Bouverie, and Mr. Anson following us.",
+      "inference_basis": ""
+    }
+  ]
+}

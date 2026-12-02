@@ -1,0 +1,19 @@
+{
+  "year": 1850,
+  "entries": [
+    {
+      "id": "victoria-1850-09-06",
+      "week_key": "1850-09-W1",
+      "month_week": "09-W1",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "September 6, 1850.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "十点半，我同杜罗夫人和恩内斯特·莱宁根出发，驱车到因弗考尔德，离宅子约四分之三英里，我们的随从和小马已在那里等着。",
+      "content_orig": "At half-past ten o’clock we set off with Lady Douro and Ernest Leiningen,[27] and drove to _Invercauld_, about three-quarters of a mile beyond the house, where we found our people and ponies",
+      "inference_basis": ""
+    }
+  ]
+}

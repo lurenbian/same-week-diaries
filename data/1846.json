@@ -1,0 +1,19 @@
+{
+  "year": 1846,
+  "entries": [
+    {
+      "id": "victoria-1846-08-20",
+      "week_key": "1846-08-W3",
+      "month_week": "08-W3",
+      "continent": "europe",
+      "author": "维多利亚女王 (Queen Victoria)",
+      "work_title": "Leaves from the Journal of Our Life in the Highlands / 高地生活日记抄",
+      "original_date_label": "On Board the Victoria and Albert, Dartmouth, Thursday, August 20, 1846.",
+      "date_precision": "exact",
+      "location": "巴尔莫勒尔 / 苏格兰高地",
+      "content_zh": "轮船驶过德文郡美丽的海岸，这些地方三年前我们也经过——西顿、锡德茅斯（我们在岸外停了十分钟）、阿克茅斯、廷茅斯等等。",
+      "content_orig": "We steamed past the various places on the beautiful coast of _Devonshire_ which we had passed three years ago--_Seaton_, _Sidmouth_, off which we stopped for ten minutes, _Axmouth_, _Teignmo",
+      "inference_basis": ""
+    }
+  ]
+}
