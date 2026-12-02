@@ -3,400 +3,660 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>同一周，三洲日记 · 1660—1912</title>
-<meta name="description" content="纯静态跨时空历史日记周历：点击任意年-月-周，同屏阅读美洲、欧洲、亚洲真实历史人物的第一手日记。覆盖 1660—1912，收录 436 则、24 个三洲全齐的同周切片。">
-<meta name="keywords" content="历史日记,周历,跨时空,三洲,1860,1912,公有领域,Project Gutenberg,Wikisource,青空文库">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="同一周，三洲日记">
-<meta property="og:title" content="同一周，三洲日记 · 1660—1912">
-<meta property="og:description" content="点击任意年-月-周，同屏阅读美洲、欧洲、亚洲真实历史人物的第一手日记；双时间模式、12×4 周密度热力矩阵，436 则、24 个三洲全齐切片。">
-<meta name="twitter:card" content="summary">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='6' fill='%23f6f2e9' stroke='%239b3229' stroke-width='4'/%3E%3Cline x1='12' y1='22' x2='52' y2='22' stroke='%23a35c3e' stroke-width='5'/%3E%3Cline x1='12' y1='32' x2='52' y2='32' stroke='%233f6079' stroke-width='5'/%3E%3Cline x1='12' y1='42' x2='52' y2='42' stroke='%234d6d51' stroke-width='5'/%3E%3C/svg%3E">
+<title>1900 日记 · 跨洲私人日记周历（附 1660—1912 前后年份汇总）</title>
+<meta name="description" content="纯静态历史日记阅读页：以密度最高的 1900 年（112 则、37 周）为主轴按周对照美洲、欧洲与亚洲第一手日记；1900 年前后（1660—1899、1901—1912）按年汇总浏览。">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='6' fill='%23faf8f4' stroke='%239b3229' stroke-width='4'/%3E%3Cline x1='14' y1='22' x2='50' y2='22' stroke='%239c4a35' stroke-width='5'/%3E%3Cline x1='14' y1='32' x2='50' y2='32' stroke='%233b5d78' stroke-width='5'/%3E%3Cline x1='14' y1='42' x2='50' y2='42' stroke='%233f6647' stroke-width='5'/%3E%3C/svg%3E">
 <style>
 :root{
-  --paper:#f6f2e9;
-  --paper-2:#fdfaf3;
-  --paper-3:#f0eadd;
-  --ink:#2b2620;
-  --ink-2:#6e6555;
-  --ink-3:#9a8f7d;
-  --line:#ddd2bd;
-  --line-2:#c9bda4;
-  --red:#9b3229;
-  --americas:#a35c3e;
-  --europe:#3f6079;
-  --asia:#4d6d51;
-  --serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",Georgia,serif;
-  --sans:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  --bg:#faf8f4;
+  --surface:#ffffff;
+  --muted-bg:#f2eee6;
+  --ink:#1f1d1a;
+  --ink-2:#5c564d;
+  --ink-3:#8a8275;
+  --line:#e5dfd3;
+  --line-2:#cfc6b6;
+  --accent:#9b3229;
+  --americas:#9c4a35;
+  --europe:#3b5d78;
+  --asia:#3f6647;
+  --serif:"Noto Serif CJK SC","Source Han Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
 }
 *{box-sizing:border-box}
 [hidden]{display:none !important}
 html{scroll-behavior:smooth}
 body{
-  margin:0;background:var(--paper);color:var(--ink);
-  font-family:var(--serif);
-  background-image:radial-gradient(rgba(120,100,70,.035) 1px,transparent 1px);
-  background-size:5px 5px;
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
 }
-body::before{
-  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
-  box-shadow:inset 0 0 160px rgba(120,95,60,.09);
+a{color:var(--accent)}
+button,input,select{font-family:inherit}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:2px;
 }
-.wrap{position:relative;z-index:1;max-width:1440px;margin:0 auto;padding:0 40px 80px}
-a{color:inherit}
-button,select,input{font-family:inherit}
 
-/* ---------- masthead ---------- */
+.wrap{
+  max-width:1280px;
+  margin:0 auto;
+  padding:28px 24px 72px;
+}
+
+/* ---------- 头部：朴素清晰 ---------- */
 .masthead{
-  display:flex;align-items:flex-start;gap:26px;
-  padding:52px 0 30px;border-bottom:3px double var(--line-2);
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:20px;
+  padding-bottom:18px;
+  border-bottom:1px solid var(--line-2);
 }
-.seal{
-  flex:none;width:66px;height:66px;border:2px solid var(--red);border-radius:4px;
-  color:var(--red);display:flex;align-items:center;justify-content:center;
-  font-size:22px;line-height:1.05;letter-spacing:2px;writing-mode:vertical-rl;
-  font-weight:700;transform:rotate(-3deg);opacity:.9;
-  box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 4px rgba(155,50,41,.35);
-}
-.titles{flex:1;min-width:0}
+.titles{min-width:0}
 .eyebrow{
-  margin:0 0 12px;font-family:var(--sans);font-size:11px;letter-spacing:.28em;
-  color:var(--ink-3);text-transform:uppercase;
+  margin:0 0 6px;
+  font-size:12px;
+  color:var(--ink-3);
+  letter-spacing:.06em;
 }
-h1{margin:0;font-size:40px;letter-spacing:.1em;font-weight:600;line-height:1.25}
-.dek{margin:14px 0 0;font-size:15px;color:var(--ink-2);line-height:1.9;letter-spacing:.03em}
+h1{
+  margin:0;
+  font-family:var(--serif);
+  font-size:32px;
+  font-weight:700;
+  line-height:1.2;
+  letter-spacing:.04em;
+  color:var(--ink);
+}
+.dek{
+  margin:8px 0 0;
+  font-size:14px;
+  color:var(--ink-2);
+  line-height:1.7;
+  max-width:740px;
+}
 .stats{
-  flex:none;text-align:right;font-family:var(--sans);font-size:12px;
-  color:var(--ink-2);line-height:2.1;white-space:nowrap;padding-top:6px;
+  flex:none;
+  text-align:right;
+  font-size:13px;
+  color:var(--ink-2);
+  white-space:nowrap;
 }
-.stats b{display:block;font-family:var(--serif);font-size:26px;color:var(--red);font-weight:600;letter-spacing:.04em}
-.stats .sub{color:var(--ink-3);font-size:11px;letter-spacing:.1em}
+.stats strong{
+  display:block;
+  font-family:var(--serif);
+  font-size:22px;
+  color:var(--accent);
+  font-weight:700;
+}
 
-/* ---------- 3-line reading guide ---------- */
+/* ---------- 三行阅读指引 ---------- */
 .guide{
-  display:flex;align-items:flex-start;gap:14px;
-  padding:11px 16px;margin:12px 0 4px;
-  background:var(--paper-2);border:1px solid var(--line);border-left:3px solid var(--red);
-  border-radius:2px;font-family:var(--sans);font-size:12px;color:var(--ink-2);line-height:1.75;
+  margin:14px 0 18px;
+  padding:12px 16px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-left:3px solid var(--accent);
+  border-radius:4px;
+  font-size:13px;
+  color:var(--ink-2);
+  line-height:1.75;
 }
-.guide-tag{
-  flex:none;font-size:10.5px;letter-spacing:.14em;color:var(--red);font-weight:600;
-  padding-top:2px;white-space:nowrap;
+.guide-title{
+  font-size:12px;
+  font-weight:600;
+  color:var(--accent);
+  margin-bottom:4px;
 }
-.guide ol{margin:0;padding-left:18px;flex:1;min-width:0}
-.guide li{margin:0}
+.guide ol{
+  margin:0;
+  padding-left:18px;
+}
+.guide li{margin:2px 0}
 .guide b{color:var(--ink);font-weight:600}
+.guide code{
+  font-family:var(--sans);
+  font-size:12px;
+  background:var(--muted-bg);
+  padding:1px 5px;
+  border-radius:3px;
+  color:var(--ink);
+}
 
-/* ---------- toolbar ---------- */
-.toolbar{
-  position:sticky;top:0;z-index:20;
-  background:rgba(246,242,233,.96);backdrop-filter:blur(8px);
-  border-bottom:1px solid var(--line);
-  padding:14px 0 12px;margin-bottom:6px;
-  display:flex;flex-wrap:wrap;align-items:center;gap:12px 26px;justify-content:space-between;
+/* ---------- 主导航栏 ---------- */
+.navpanel{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:14px 16px;
+  margin-bottom:20px;
 }
-.weeknav{display:flex;align-items:center;gap:14px;min-width:0}
-.navbtn{
-  width:38px;height:38px;flex:none;border:1px solid var(--line-2);background:var(--paper-2);
-  color:var(--ink);font-size:20px;line-height:1;cursor:pointer;border-radius:2px;
-  transition:.18s;
+.navtop{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
 }
-.navbtn:hover:not(:disabled){background:var(--red);color:#fff;border-color:var(--red)}
-.navbtn:disabled{opacity:.32;cursor:not-allowed}
-.current{min-width:250px}
-.current .line1{font-size:23px;letter-spacing:.06em}
-.current .line1 em{font-style:normal;color:var(--red);font-size:29px;font-weight:600}
-.current .line2{
-  display:block;margin-top:3px;font-family:var(--sans);font-size:11px;
-  color:var(--ink-3);letter-spacing:.12em;
+.tabs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
 }
-.controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.controls label{font-family:var(--sans);font-size:11px;color:var(--ink-3);letter-spacing:.1em;margin-right:2px}
-.ctlgroup{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px}
-select{
-  appearance:none;border:1px solid var(--line-2);background:var(--paper-2);
-  color:var(--ink);padding:9px 28px 9px 11px;border-radius:2px;font-size:13px;cursor:pointer;
-  background-image:linear-gradient(45deg,transparent 50%,var(--ink-3) 50%),linear-gradient(135deg,var(--ink-3) 50%,transparent 50%);
-  background-position:calc(100% - 15px) 17px,calc(100% - 10px) 17px;
-  background-size:5px 5px,5px 5px;background-repeat:no-repeat;
+.tabbtn{
+  border:1px solid var(--line-2);
+  background:var(--bg);
+  color:var(--ink-2);
+  padding:8px 14px;
+  font-size:13.5px;
+  font-weight:500;
+  border-radius:4px;
+  cursor:pointer;
+  transition:background .15s,border-color .15s,color .15s;
 }
-select:focus,button:focus-visible,input:focus{outline:2px solid var(--red);outline-offset:2px}
-select:disabled{opacity:.4;cursor:not-allowed}
-.tbtn{
-  border:1px solid var(--line-2);background:transparent;color:var(--ink-2);
-  padding:9px 13px;font-size:12.5px;cursor:pointer;border-radius:2px;transition:.18s;
-  letter-spacing:.05em;
+.tabbtn:hover{border-color:var(--ink);color:var(--ink)}
+.tabbtn.active{
+  background:var(--ink);
+  color:#fff;
+  border-color:var(--ink);
 }
-.tbtn:hover:not(:disabled){border-color:var(--red);color:var(--red);background:var(--paper-2)}
-.tbtn:disabled{opacity:.35;cursor:not-allowed}
-.tbtn.active{background:var(--ink);color:var(--paper-2);border-color:var(--ink)}
-.modesep{width:1px;height:22px;background:var(--line-2);margin:0 4px}
-
-.searchbar{display:flex;align-items:center;gap:10px;flex:1 1 230px;min-width:210px;justify-content:flex-end}
+.searchbar{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex:1 1 260px;
+  max-width:420px;
+  justify-content:flex-end;
+}
 #searchInput{
-  width:100%;max-width:330px;border:1px solid var(--line-2);background:var(--paper-2);
-  color:var(--ink);padding:9px 12px;border-radius:2px;font-size:13px;
+  width:100%;
+  border:1px solid var(--line-2);
+  background:var(--bg);
+  color:var(--ink);
+  padding:8px 11px;
+  border-radius:4px;
+  font-size:13.5px;
 }
 #searchInput::placeholder{color:var(--ink-3)}
-#searchInfo{font-family:var(--sans);font-size:11px;color:var(--ink-3);white-space:nowrap;letter-spacing:.04em}
+.btn{
+  border:1px solid var(--line-2);
+  background:var(--surface);
+  color:var(--ink-2);
+  padding:7px 12px;
+  font-size:13px;
+  border-radius:4px;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:border-color .15s,color .15s,background .15s;
+}
+.btn:hover:not(:disabled){border-color:var(--ink);color:var(--ink);background:var(--muted-bg)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
 
-/* ---------- year rail ---------- */
-.rail{display:flex;align-items:center;gap:14px;margin:12px 0 16px;min-width:0}
-.rail-label{
-  flex:none;font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;
-  color:var(--ink-3);writing-mode:vertical-rl;line-height:1.2;
-  border-left:2px solid var(--red);padding-left:6px;
+/* ---------- 1900 逐周控制与时间轴 ---------- */
+.subpanel{
+  margin-top:14px;
+  padding-top:14px;
+  border-top:1px solid var(--line);
 }
-.rail-scroll{
-  display:flex;gap:5px;overflow-x:auto;padding:6px 2px 10px;scrollbar-width:thin;
-  scrollbar-color:var(--line-2) transparent;
+.weekbar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:12px;
 }
-.rail-scroll::-webkit-scrollbar{height:5px}
-.rail-scroll::-webkit-scrollbar-thumb{background:var(--line-2);border-radius:3px}
+.weeknav{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-width:0;
+}
+.stepbtn{
+  width:34px;
+  height:34px;
+  flex:none;
+  border:1px solid var(--line-2);
+  background:var(--bg);
+  color:var(--ink);
+  font-size:18px;
+  line-height:1;
+  border-radius:4px;
+  cursor:pointer;
+}
+.stepbtn:hover:not(:disabled){background:var(--ink);color:#fff;border-color:var(--ink)}
+.stepbtn:disabled{opacity:.35;cursor:not-allowed}
+.curlabel strong{
+  font-family:var(--serif);
+  font-size:18px;
+  color:var(--ink);
+  font-weight:700;
+}
+.curlabel span{
+  display:block;
+  font-size:12px;
+  color:var(--ink-3);
+}
+.weekactions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.month-timeline{
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:8px;
+}
+.mblock{
+  background:var(--bg);
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:7px 8px;
+}
+.mblock-head{
+  font-size:12px;
+  font-weight:600;
+  color:var(--ink-2);
+  margin-bottom:5px;
+  display:flex;
+  justify-content:space-between;
+}
+.mblock-head span{font-weight:400;color:var(--ink-3);font-size:11px}
+.wbtns{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:4px;
+}
+.wbtn{
+  position:relative;
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--ink-2);
+  padding:5px 0;
+  font-size:11.5px;
+  border-radius:3px;
+  cursor:pointer;
+  text-align:center;
+  line-height:1.1;
+}
+.wbtn:hover:not(:disabled){border-color:var(--ink);color:var(--ink)}
+.wbtn:disabled{
+  background:transparent;
+  color:#c9c1b4;
+  border-color:transparent;
+  cursor:default;
+}
+.wbtn.full3::after{
+  content:"";
+  display:inline-block;
+  width:5px;
+  height:5px;
+  border-radius:50%;
+  background:var(--accent);
+  margin-left:2px;
+  vertical-align:middle;
+}
+.wbtn.on{
+  background:var(--accent);
+  border-color:var(--accent);
+  color:#fff;
+  font-weight:600;
+}
+.wbtn.on.full3::after{background:#fff}
+
+.timeline-legend{
+  margin-top:8px;
+  font-size:12px;
+  color:var(--ink-3);
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  align-items:center;
+}
+.dot3{
+  display:inline-block;
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:var(--accent);
+  margin-right:4px;
+  vertical-align:middle;
+}
+
+/* ---------- 前后年份汇总面板 ---------- */
+.ygroup{margin-bottom:12px}
+.ygroup:last-child{margin-bottom:0}
+.ygroup-title{
+  font-size:12.5px;
+  font-weight:600;
+  color:var(--ink-2);
+  margin:0 0 8px;
+}
+.ychips{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+}
 .ychip{
-  flex:none;min-width:52px;border:1px solid var(--line);background:var(--paper-2);
-  padding:6px 8px 5px;cursor:pointer;text-align:center;border-radius:2px;transition:.16s;
-  font-family:var(--sans);
+  border:1px solid var(--line);
+  background:var(--bg);
+  color:var(--ink-2);
+  padding:5px 10px;
+  font-size:12.5px;
+  border-radius:4px;
+  cursor:pointer;
 }
-.ychip .y{font-size:12px;letter-spacing:.04em;color:var(--ink-2);display:block}
-.ychip .n{font-size:9px;color:var(--ink-3);display:block;margin-top:2px}
-.ychip:hover{border-color:var(--red);transform:translateY(-2px)}
-.ychip.on{background:var(--red);border-color:var(--red)}
-.ychip.on .y,.ychip.on .n{color:#fff}
-.ychip.pre .y{color:var(--asia)}
-.ychip.pre{border-style:dashed}
-.ychip.pre.on{background:var(--asia);border-color:var(--asia)}
-.rail-sep{
-  flex:none;width:1px;background:var(--line-2);margin:4px 6px;align-self:stretch;
+.ychip:hover{border-color:var(--ink);color:var(--ink)}
+.ychip.dense{border-color:var(--line-2);font-weight:600;color:var(--ink)}
+.ychip.on{
+  background:var(--accent);
+  border-color:var(--accent);
+  color:#fff;
+  font-weight:600;
 }
+.ychip small{opacity:.75;font-size:11px;margin-left:3px}
 
-/* ---------- view head ---------- */
+/* ---------- 视图标题与提示 ---------- */
 .viewhead{
-  display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;
-  border-left:4px solid var(--red);padding:4px 0 4px 14px;margin:0 0 16px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:10px 16px;
+  margin-bottom:14px;
 }
-.viewhead h2{margin:0;font-size:20px;letter-spacing:.08em;font-weight:600}
-.viewhead .hint{font-size:13px;color:var(--ink-2);line-height:1.8}
+.viewhead h2{
+  margin:0;
+  font-family:var(--serif);
+  font-size:21px;
+  font-weight:700;
+}
+.viewhead .hint{
+  font-size:13px;
+  color:var(--ink-2);
+}
 .viewhead .count{
-  margin-left:auto;font-family:var(--sans);font-size:11.5px;color:var(--ink-3);
-  letter-spacing:.08em;
+  margin-left:auto;
+  font-size:12.5px;
+  color:var(--ink-3);
 }
-.eggnote{
-  background:var(--paper-3);border:1px dashed var(--line-2);color:var(--ink-2);
-  padding:10px 16px;margin:-4px 0 18px;font-size:13px;line-height:1.8;
-}
-.eggnote b{color:var(--red);font-weight:600}
-.crossnote{
-  background:var(--paper-2);border-left:3px solid var(--europe);color:var(--ink-2);
-  padding:10px 16px;margin:0 0 18px;font-size:13px;line-height:1.85;
-}
-.crossnote b{color:var(--europe)}
-
-/* ---------- heat matrix ---------- */
-.heat{
-  border:1px solid var(--line);background:var(--paper-2);
-  padding:14px 16px 16px;margin:0 0 22px;border-radius:2px;
-}
-.heat-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:12px}
-.heat-head h3{margin:0;font-size:14px;letter-spacing:.1em;font-weight:600}
-.heat-head .sub{font-family:var(--sans);font-size:11px;color:var(--ink-3);letter-spacing:.06em}
-.heat-legend{margin-left:auto;display:flex;align-items:center;gap:6px;flex-wrap:wrap;
-  font-family:var(--sans);font-size:10.5px;color:var(--ink-3)}
-.heat-legend i{display:inline-block;width:14px;height:12px;border:1px solid var(--line-2);border-radius:1px}
-.heat-legend .l0{background:var(--paper-3)}
-.heat-legend .l1{background:#e7ddc6}
-.heat-legend .l2{background:#c9a97a}
-.heat-legend .l3{background:var(--red)}
-.heat-grid{display:grid;grid-template-columns:46px repeat(4,minmax(0,1fr));gap:4px}
-.heat-whead{font-family:var(--sans);font-size:10px;color:var(--ink-3);text-align:center;letter-spacing:.06em;padding-bottom:2px}
-.heat-mlabel{font-family:var(--sans);font-size:10.5px;color:var(--ink-2);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;letter-spacing:.04em}
-.heatcell{
-  border:1px solid var(--line);border-radius:2px;min-height:32px;cursor:pointer;
-  font-family:var(--sans);font-size:11px;display:flex;align-items:center;justify-content:center;
-  gap:4px;transition:.15s;padding:2px;line-height:1;
-}
-.heatcell:hover{transform:scale(1.06);box-shadow:0 2px 8px rgba(90,70,40,.18);z-index:2;position:relative}
-.heatcell .hc-n{font-size:10px;opacity:.85}
-.heatcell.lv0{background:var(--paper-3);color:var(--ink-3)}
-.heatcell.lv1{background:#e7ddc6;color:#5f5035;border-color:#d8c8a6}
-.heatcell.lv2{background:#c9a97a;color:#fff;border-color:#b8955f}
-.heatcell.lv3{background:var(--red);color:#fff;border-color:#822a23}
-.heatcell.sel{outline:2px solid var(--ink);outline-offset:1px}
-.heat-tip{
-  position:fixed;z-index:60;pointer-events:none;max-width:260px;
-  background:var(--ink);color:var(--paper-2);padding:8px 11px;border-radius:2px;
-  font-family:var(--sans);font-size:11px;line-height:1.7;box-shadow:0 4px 14px rgba(0,0,0,.22);
+.banner{
+  background:var(--muted-bg);
+  border-radius:4px;
+  padding:9px 14px;
+  margin-bottom:16px;
+  font-size:13px;
+  color:var(--ink-2);
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
 }
 
-/* ---------- triptych ---------- */
-.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+/* ---------- 三洲正文分栏 ---------- */
+.triptych{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+  align-items:start;
+}
 .lane{min-width:0}
 .lane-head{
-  border-top:3px solid var(--c);padding:12px 0 12px;margin-bottom:14px;
-  border-bottom:1px solid var(--line);
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  padding:8px 0 10px;
+  margin-bottom:12px;
+  border-bottom:2px solid var(--c);
 }
-.lane-head .zh{font-size:21px;letter-spacing:.16em;font-weight:600}
-.lane-head .en{font-family:var(--sans);font-size:10px;letter-spacing:.22em;color:var(--ink-3);margin-left:8px}
+.lane-head .zh{
+  font-family:var(--serif);
+  font-size:18px;
+  font-weight:700;
+  color:var(--ink);
+}
 .lane-head .num{
-  float:right;font-family:var(--sans);font-size:11px;color:var(--c);
-  border:1px solid var(--c);border-radius:10px;padding:2px 9px;margin-top:4px;
+  font-size:12px;
+  color:var(--c);
+  font-weight:600;
 }
 .lane[data-continent="americas"]{--c:var(--americas)}
 .lane[data-continent="europe"]{--c:var(--europe)}
 .lane[data-continent="asia"]{--c:var(--asia)}
 
-.card{
-  position:relative;background:var(--paper-2);border:1px solid var(--line);
-  border-radius:2px;padding:20px 20px 14px;margin-bottom:16px;
-  box-shadow:0 1px 2px rgba(90,70,40,.05);
-  animation:rise .42s ease both;
-  transition:box-shadow .2s,transform .2s;
-}
-@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.card:hover{box-shadow:0 5px 18px rgba(90,70,40,.11);transform:translateY(-1px)}
-.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--c);opacity:.75}
-.card:nth-child(2n){animation-delay:.06s}
-.card:nth-child(3n){animation-delay:.12s}
-.card .author{font-size:18px;letter-spacing:.06em;font-weight:600;line-height:1.5}
-.card .work{font-size:12.5px;color:var(--ink-2);margin-top:3px;line-height:1.6}
-.card .meta{
-  display:flex;flex-wrap:wrap;gap:6px 12px;margin:12px 0 10px;
-  font-family:var(--sans);font-size:11.5px;color:var(--ink-2);
-  border-top:1px dotted var(--line-2);padding-top:10px;
-}
-.card .meta .loc::before{content:"⌖ ";color:var(--c)}
-.card .meta .date::before{content:"◷ ";color:var(--c)}
-.badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
-.badge{
-  font-family:var(--sans);font-size:10.5px;letter-spacing:.06em;
-  border:1px solid var(--line-2);color:var(--ink-2);padding:2px 8px;border-radius:2px;
-  background:var(--paper-3);
-}
-.badge.inferred{border-color:var(--red);color:var(--red);background:transparent}
-.badge.lunar{border-color:var(--asia);color:var(--asia);background:transparent}
-.badge.lang{color:var(--c);border-color:var(--c)}
-button.basis-btn{cursor:pointer;transition:.15s}
-button.basis-btn:hover{background:var(--red);color:#fff}
-.basis-panel{
-  background:var(--paper-3);border-left:3px solid var(--red);padding:9px 12px;
-  margin:-6px 0 12px;font-family:var(--sans);font-size:11.5px;line-height:1.8;color:var(--ink-2);
-}
-.basis-panel b{color:var(--red);font-weight:600;letter-spacing:.06em}
-.zh{
-  margin:0;font-size:15px;line-height:2.02;letter-spacing:.02em;
-  text-align:justify;overflow-wrap:anywhere;
-}
-.orig{margin-top:14px;border-top:1px dotted var(--line-2);padding-top:10px}
-.orig summary{
-  cursor:pointer;font-family:var(--sans);font-size:11.5px;color:var(--ink-3);
-  letter-spacing:.1em;list-style:none;display:flex;align-items:center;gap:6px;
-}
-.orig summary::-webkit-details-marker{display:none}
-.orig summary::before{content:"+";color:var(--red);font-size:14px;width:12px}
-.orig[open] summary::before{content:"−"}
-.orig summary .toggle{margin-left:auto}
-.orig p{
-  margin:12px 0 2px;font-size:13px;line-height:1.9;color:var(--ink-2);
-  background:var(--paper-3);padding:13px 15px;border-left:2px solid var(--line-2);
-  overflow-wrap:anywhere;
-}
-.orig p[lang="en"],.orig p[lang="fr"]{font-family:Georgia,"Times New Roman",serif}
-.card-foot{
-  margin-top:12px;font-family:var(--sans);font-size:10px;color:var(--ink-3);
-  letter-spacing:.08em;display:flex;justify-content:space-between;gap:10px;
-}
 .weektag{
-  font-family:var(--sans);font-size:10.5px;letter-spacing:.12em;color:var(--c);
-  margin:18px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line);
-  display:flex;justify-content:space-between;
+  font-size:12px;
+  font-weight:600;
+  color:var(--c);
+  margin:16px 0 8px;
+  padding-bottom:4px;
+  border-bottom:1px solid var(--line);
+  display:flex;
+  justify-content:space-between;
 }
 .weektag:first-child{margin-top:0}
 
-.empty{
-  border:1px dashed var(--line-2);background:transparent;padding:26px 18px;
-  text-align:center;color:var(--ink-3);border-radius:2px;
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-top:3px solid var(--c);
+  border-radius:4px;
+  padding:16px 18px 14px;
+  margin-bottom:14px;
 }
-.empty .mark{font-size:22px;color:var(--line-2);margin:0 0 8px}
-.empty p{margin:0;font-size:13px;line-height:1.8}
-.empty .near{
-  margin-top:14px;padding-top:12px;border-top:1px dotted var(--line);
-  font-size:11.5px;color:var(--ink-2);
+.card .author{
+  font-family:var(--serif);
+  font-size:17px;
+  font-weight:700;
+  color:var(--ink);
 }
-.empty .near button{
-  border:none;background:none;color:var(--c);cursor:pointer;font-size:11.5px;
-  padding:0 2px;text-decoration:underline;text-underline-offset:3px;
+.card .work{
+  font-size:12.5px;
+  color:var(--ink-2);
+  margin-top:2px;
 }
-.noresult{
-  grid-column:1/-1;text-align:center;padding:48px 20px;
-  border:1px dashed var(--line-2);color:var(--ink-2);
+.card .meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 12px;
+  margin:8px 0 10px;
+  font-size:12px;
+  color:var(--ink-3);
 }
-.noresult h3{font-size:18px;margin:0 0 10px;color:var(--ink);font-weight:600}
-.noresult p{font-size:13.5px;line-height:1.9;margin:0 0 18px}
-.noresult button{
-  border:1px solid var(--red);color:var(--red);background:transparent;
-  padding:9px 18px;cursor:pointer;font-size:13px;border-radius:2px;margin:0 4px;
+.badges{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-bottom:10px;
 }
-.noresult button:hover{background:var(--red);color:#fff}
+.badge{
+  font-size:11px;
+  padding:2px 7px;
+  border-radius:3px;
+  border:1px solid var(--line-2);
+  background:var(--bg);
+  color:var(--ink-2);
+}
+.badge.inferred{
+  border-color:var(--accent);
+  color:var(--accent);
+  background:#fff;
+  cursor:pointer;
+}
+.badge.inferred:hover{
+  background:var(--accent);
+  color:#fff;
+}
+.badge.lunar{
+  border-color:var(--asia);
+  color:var(--asia);
+  background:#fff;
+}
+.basis-panel{
+  background:var(--muted-bg);
+  border-left:3px solid var(--accent);
+  padding:8px 12px;
+  margin:-4px 0 12px;
+  font-size:12px;
+  line-height:1.65;
+  color:var(--ink-2);
+}
+.basis-panel b{color:var(--accent)}
+.zh{
+  margin:0;
+  font-family:var(--serif);
+  font-size:15.5px;
+  line-height:1.9;
+  color:var(--ink);
+  overflow-wrap:anywhere;
+}
+.orig{
+  margin-top:12px;
+  border-top:1px solid var(--line);
+  padding-top:8px;
+}
+.orig summary{
+  cursor:pointer;
+  font-size:12px;
+  color:var(--ink-3);
+  list-style:none;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.orig summary::-webkit-details-marker{display:none}
+.orig summary:hover{color:var(--ink)}
+.orig p{
+  margin:10px 0 2px;
+  font-size:13.5px;
+  line-height:1.8;
+  color:var(--ink-2);
+  background:var(--bg);
+  padding:10px 12px;
+  border-left:2px solid var(--line-2);
+  overflow-wrap:anywhere;
+}
+.orig p[lang="en"],.orig p[lang="fr"]{font-family:Georgia,"Times New Roman",serif}
 
-/* ---------- notes ---------- */
+.empty-quiet{
+  padding:16px 14px;
+  border:1px solid var(--line);
+  border-radius:4px;
+  background:var(--surface);
+  font-size:13px;
+  color:var(--ink-3);
+  line-height:1.7;
+}
+.empty-quiet button{
+  border:none;
+  background:none;
+  color:var(--accent);
+  padding:0;
+  cursor:pointer;
+  font-size:13px;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+
+.noresult{
+  grid-column:1/-1;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:4px;
+  padding:28px 20px;
+  text-align:center;
+  color:var(--ink-2);
+}
+.noresult h3{margin:0 0 8px;font-size:17px;color:var(--ink)}
+.noresult p{margin:0 0 14px;font-size:13.5px}
+.noresult-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+
+/* ---------- 简洁页脚与说明 ---------- */
 .notes{
-  margin-top:52px;border-top:3px double var(--line-2);padding-top:30px;
-  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;
+  margin-top:44px;
+  padding-top:24px;
+  border-top:1px solid var(--line-2);
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;
 }
 .note h3{
-  margin:0 0 14px;font-size:15px;letter-spacing:.12em;
-  border-bottom:1px solid var(--line);padding-bottom:9px;
+  margin:0 0 10px;
+  font-family:var(--serif);
+  font-size:15px;
+  color:var(--ink);
 }
-.note h3 span{font-family:var(--sans);font-size:10px;color:var(--ink-3);letter-spacing:.16em;margin-left:8px}
-.note p,.note li{font-size:12.5px;line-height:1.95;color:var(--ink-2);margin:0 0 8px}
-.note ul{padding-left:18px;margin:0}
-.note li{margin-bottom:6px}
-.note b{color:var(--ink);font-weight:600}
-.note .src{color:var(--red);font-weight:600}
-.authors{margin-top:26px;border-top:1px solid var(--line);padding-top:20px}
-.authors summary{cursor:pointer;font-size:14px;letter-spacing:.1em;color:var(--ink)}
-.authorlist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 22px;margin-top:16px}
-.agroup h4{font-size:12px;letter-spacing:.1em;margin:0 0 8px;color:var(--c)}
+.note p,.note li{
+  font-size:12.5px;
+  line-height:1.8;
+  color:var(--ink-2);
+  margin:0 0 6px;
+}
+.note ul{margin:0;padding-left:18px}
+.authors{
+  margin-top:20px;
+  padding-top:14px;
+  border-top:1px solid var(--line);
+}
+.authors summary{
+  cursor:pointer;
+  font-size:13.5px;
+  font-weight:600;
+  color:var(--ink);
+}
+.authorlist{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin-top:12px;
+}
+.agroup h4{margin:0 0 6px;font-size:12.5px;color:var(--c)}
 .authorlist button{
-  display:block;width:100%;text-align:left;border:none;background:none;cursor:pointer;
-  font-size:12px;color:var(--ink-2);padding:3px 0;line-height:1.6;
+  display:block;
+  width:100%;
+  text-align:left;
+  border:none;
+  background:none;
+  cursor:pointer;
+  font-size:12.5px;
+  color:var(--ink-2);
+  padding:3px 0;
 }
-.authorlist button:hover{color:var(--red);text-decoration:underline;text-underline-offset:3px}
-.authorlist small{color:var(--ink-3);font-size:10.5px}
+.authorlist button:hover{color:var(--accent);text-decoration:underline}
+.authorlist small{color:var(--ink-3)}
 footer{
-  margin-top:38px;border-top:1px solid var(--line);padding-top:16px;
-  font-family:var(--sans);font-size:11px;color:var(--ink-3);
-  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;letter-spacing:.06em;
+  margin-top:28px;
+  padding-top:14px;
+  border-top:1px solid var(--line);
+  font-size:12px;
+  color:var(--ink-3);
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:8px 18px;
 }
 
-@media (max-width:1080px){
-  .wrap{padding:0 24px 60px}
+@media (max-width:1024px){
+  .month-timeline{grid-template-columns:repeat(3,minmax(0,1fr))}
   .triptych{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .notes{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .authorlist{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .stats{display:none}
-  .searchbar{justify-content:flex-start}
+  .notes,.authorlist{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:720px){
-  h1{font-size:29px}
-  .masthead{padding:30px 0 22px;gap:16px}
-  .seal{width:50px;height:50px;font-size:17px}
-  .toolbar{position:static}
-  .triptych,.notes{grid-template-columns:1fr}
-  .authorlist{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .current{min-width:0}
-  .current .line1{font-size:18px}
-  .current .line1 em{font-size:22px}
-  .heat{padding:12px 10px}
-  .heat-grid{grid-template-columns:34px repeat(4,minmax(0,1fr));gap:3px}
-  .heatcell{min-height:28px;font-size:10px}
-  .heat-mlabel{font-size:9.5px;padding-right:4px}
-  .heat-legend{margin-left:0}
-  footer{flex-direction:column;gap:7px;line-height:1.7}
-  #searchInput{max-width:none}
-  .ctlgroup{width:100%}
-  .ctlgroup select{flex:1 1 0;min-width:0;padding-left:8px;padding-right:22px;font-size:12px}
-  .controls select{background-position:calc(100% - 12px) 15px,calc(100% - 8px) 15px}
+  .wrap{padding:18px 14px 48px}
+  .masthead{flex-direction:column;align-items:flex-start;gap:8px}
+  .stats{text-align:left;white-space:normal}
+  .stats strong{display:inline;margin-right:6px;font-size:18px}
+  h1{font-size:26px}
+  .searchbar{max-width:none;width:100%}
+  .month-timeline{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .triptych,.notes,.authorlist{grid-template-columns:1fr}
+  .viewhead .count{margin-left:0}
 }
 </style>
 </head>
@@ -404,68 +664,64 @@ footer{
 <div class="wrap">
 
   <header class="masthead">
-    <div class="seal">日记</div>
     <div class="titles">
-      <p class="eyebrow">Diaries of the Same Week &nbsp;·&nbsp; 1660—1912</p>
-      <h1>同一周，三洲日记</h1>
-      <p class="dek">把散落在美洲、欧洲、亚洲的私人日记，按「年 — 月 — 周」对齐到同一格时间里。<br>
-      同一周，有人在围城，有人在登高，有人只是记下一场霜。</p>
+      <p class="eyebrow">1900 逐周主轴 · 1660—1912 跨洲私人日记对照</p>
+      <h1>1900 日记</h1>
+      <p class="dek">以收录密度最高的 <strong>1900 年</strong>（112 则、37 周、13 个三洲全齐周）为主轴按周阅读美洲、欧洲与亚洲的第一手日记；1900 年之前（1660—1899）与之后（1901—1912）按年汇总。</p>
     </div>
     <div class="stats">
-      <b id="statTotal">—</b>
-      <span>则日记节录</span>
-      <span class="sub" id="statSub">—</span>
+      <strong id="statTotal">—</strong>
+      <span id="statSub">—</span>
     </div>
   </header>
 
   <aside class="guide" aria-label="阅读指引">
-    <span class="guide-tag">阅读指引</span>
+    <div class="guide-title">阅读指引</div>
     <ol>
-      <li><b>选时空</b>：点年份轴或下方 12×4 热力矩阵跳至任意一周（红格 = 三洲全齐），也可切「跨年代同周」对比不同年份的同一周。</li>
-      <li><b>读对照</b>：三栏同屏并置美洲、欧洲、亚洲第一手日记；点卡片底部「原文 · 展开对照」可核对英/法/日/古文原句。</li>
-      <li><b>辨细节</b>：点 <code>AI 推断时间</code> 徽章可展开推断依据；用 <code>←</code> <code>→</code> 键翻周，或输入关键词/作者即时过滤。</li>
+      <li><b>读 1900 主轴</b>：点下方「1900 周历时间轴」任意周格（红点 = 三洲全齐），或用 <code>‹</code> <code>›</code> / 键盘 <code>←</code> <code>→</code> 逐周翻阅。</li>
+      <li><b>看前后年份</b>：切到「前后年份汇总」，点击 1660—1899 或 1901—1912 任意年份，即可按年通读该年全部收录。</li>
+      <li><b>核对与检索</b>：卡片底部可展开英/法/日/古文原文；带 <code>AI 推断时间</code> 可点开依据，右上搜索框支持关键词与作者检索。</li>
     </ol>
   </aside>
 
-  <nav class="toolbar">
-    <div class="weeknav">
-      <button class="navbtn" id="btnPrev" title="上一周 (←)">‹</button>
-      <div class="current">
-        <div class="line1"><em id="curYear">—</em><span id="curYearUnit"> 年 </span><span id="curMonth">—</span><span id="curMonthUnit"> 月 · </span><span id="curWeek">—</span></div>
-        <span class="line2" id="curRange">—</span>
+  <section class="navpanel" aria-label="时间导航与搜索">
+    <div class="navtop">
+      <div class="tabs">
+        <button type="button" class="tabbtn active" id="tabWeekly">1900 逐周时间轴</button>
+        <button type="button" class="tabbtn" id="tabYearly">前后年份汇总（1660–1899 / 1901–1912）</button>
       </div>
-      <button class="navbtn" id="btnNext" title="下一周 (→)">›</button>
+      <div class="searchbar">
+        <input id="searchInput" type="search" placeholder="搜索关键词 / 作者…" autocomplete="off">
+        <button type="button" class="btn" id="btnClearSearch" disabled>清除</button>
+      </div>
     </div>
-    <div class="controls">
-      <label>时间模式</label>
-      <button class="tbtn active" id="btnModeYear">同一年周</button>
-      <button class="tbtn" id="btnModeCross">跨年代同周</button>
-      <i class="modesep"></i>
-      <span class="ctlgroup" id="yearControls">
-        <label for="selYear">定位</label>
-        <select id="selYear"></select>
-        <select id="selMonth"></select>
-        <select id="selWeek"></select>
-      </span>
-      <span class="ctlgroup" id="crossControls" hidden>
-        <label for="selCrossMonth">月</label>
-        <select id="selCrossMonth"></select>
-        <select id="selCrossWeek"></select>
-      </span>
-      <button class="tbtn" id="btnYearView">本年总览</button>
-      <button class="tbtn" id="btnRandom">随机一周</button>
-    </div>
-    <div class="searchbar">
-      <input id="searchInput" type="search" placeholder="关键词 / 作者过滤…" autocomplete="off">
-      <button class="tbtn" id="btnClearSearch">清除</button>
-      <span id="searchInfo"></span>
-    </div>
-  </nav>
 
-  <div class="rail">
-    <div class="rail-label">时间轴</div>
-    <div class="rail-scroll" id="yearRail"></div>
-  </div>
+    <div class="subpanel" id="weeklyPanel">
+      <div class="weekbar">
+        <div class="weeknav">
+          <button type="button" class="stepbtn" id="btnPrev" title="上一周 (←)">‹</button>
+          <div class="curlabel">
+            <strong id="curTitle">—</strong>
+            <span id="curSub">—</span>
+          </div>
+          <button type="button" class="stepbtn" id="btnNext" title="下一周 (→)">›</button>
+        </div>
+        <div class="weekactions">
+          <button type="button" class="btn" id="btnRandom">随机一周</button>
+          <button type="button" class="btn" id="btn1900All">1900 全年汇总</button>
+        </div>
+      </div>
+      <div class="month-timeline" id="weekTimeline"></div>
+      <div class="timeline-legend">
+        <span><i class="dot3"></i>红点 = 三洲全齐（美洲、欧洲、亚洲同周均有记录）</span>
+        <span>周定义：W1 = 1–7 日 · W2 = 8–15 日 · W3 = 16–23 日 · W4 = 24 日至月末</span>
+      </div>
+    </div>
+
+    <div class="subpanel" id="yearlyPanel" hidden>
+      <div id="yearGroups"></div>
+    </div>
+  </section>
 
   <main>
     <div class="viewhead">
@@ -473,75 +729,53 @@ footer{
       <span class="hint" id="viewHint">—</span>
       <span class="count" id="viewCount">—</span>
     </div>
-    <div class="eggnote" id="eggNote" hidden></div>
-    <div class="crossnote" id="crossNote" hidden></div>
-
-    <section class="heat" id="heatBox">
-      <div class="heat-head">
-        <h3>周密度热力矩阵 · <span id="heatYear">—</span></h3>
-        <span class="sub">12 月 × 4 周 · 点击格子跳转 · 色阶 = 该周覆盖大洲数</span>
-        <span class="heat-legend">
-          <i class="l0"></i>0 洲 <i class="l1"></i>1 洲 <i class="l2"></i>2 洲 <i class="l3"></i>3 洲
-        </span>
-      </div>
-      <div class="heat-grid" id="heatGrid"></div>
-    </section>
-
+    <div class="banner" id="viewBanner" hidden></div>
     <section class="triptych" id="triptych"></section>
   </main>
 
   <section class="notes">
     <div class="note">
-      <h3>序章与彩蛋 <span>PROLOGUE</span></h3>
-      <p><b>1660 年 1 月</b>是全书最早的一格：塞缪尔·佩皮斯日记连续六则（1 月 2–7 日），比 1860 年的主轴整整早两百年。它用来说明——周桶制度对任何时代的逐日文本都成立。</p>
-      <p><b>1840—1859</b> 的零星条目（曾国藩、维多利亚女王、奥尔科特）作为序章，把主轴前夜的三种生活并置；时间轴上以虚线框标出。</p>
-      <p>主轴 <b>1860—1912</b> 覆盖美国内战、太平天国、明治维新、清廷出使与庚子之变。第二阶段把密度集中填进 <b>1862–1863</b> 与 <b>1900–1901</b> 两个黄金窗口，产出 24 个三洲全齐的同周切片。</p>
+      <h3>为什么以 1900 年为周主轴</h3>
+      <p>全库 50 个年份中，<b>1900 年</b>单年收录密度最高（112 则、覆盖 37 周、13 个三洲全齐周）：包含欧洲艾米莉·劳利斯《花园日记》与布尔战争记录、亚洲皮埃尔·洛蒂庚子北京见闻与正冈子规病榻记事、美洲马克·吐温与海伦·凯勒书信。</p>
+      <p><b>1862–1863 年</b>亦各有 70 / 102 则高密度收录，在「前后年份汇总」中点选即可按年完整阅读。</p>
     </div>
     <div class="note">
-      <h3>数据来源 <span>SOURCES</span></h3>
+      <h3>数据来源与许可</h3>
       <ul>
-        <li><span class="src">Project Gutenberg</span>（纯文本直取）：佩皮斯、维多利亚女王、切斯纳特、琼斯《邦联首都战事书记日记》、道森、奥尔科特、劳利斯《花园日记》、马克·吐温书信与传记、海伦·凯勒书信、阿米尔私密日记、缪尔、托尔斯泰等。</li>
-        <li><span class="src">维基文库 Wikisource（CC BY-SA 4.0）</span> 中文：曾国藩日记与家书、翁同龢日记、薛福成、曾纪泽、戴鸿慈、唐景崧等晚清日记。</li>
-        <li><span class="src">维基文库 Wikisource（CC BY-SA 4.0）</span> 法文：皮埃尔·洛蒂《北京的最后几天》、龚古尔兄弟《日记》1862–1863 卷（Page: OCR 转写页）。</li>
-        <li><span class="src">青空文库 Aozora Bunko</span>（aozorabunko_text，日文）：正冈子规《仰卧漫录》《墨汁一滴》《病床六尺》、夏目漱石《伦敦消息》、坂本龙马书信、石川啄木、樋口一叶等。</li>
+        <li><b>Project Gutenberg</b>：英文日记与书信公有领域纯文本。</li>
+        <li><b>维基文库 Wikisource（CC BY-SA 4.0）</b>：晚清中文与法文纪事。</li>
+        <li><b>青空文库 Aozora Bunko</b>：明治日文日记（正冈子规、夏目漱石、坂本龙马等）。</li>
       </ul>
-      <p>谨致谢意：<span class="src">Project Gutenberg</span>、<span class="src">维基文库 Wikisource（CC BY-SA 4.0）</span>、<span class="src">青空文库 Aozora Bunko</span>。所选原文已进入公有领域，整理本依上述平台协议署名；点击卡片下方「原文」可与中译对照。</p>
-      <p><b>AI 透明化</b>：中文译文及标注「AI 推断时间」的周桶归属由大语言模型辅助生成，原文仅供历史阅读与对照参考。</p>
+      <p><b>Copyleft 开源</b>：代码采用 GNU GPL v3.0，整理文本沿用 CC BY-SA 4.0。</p>
     </div>
     <div class="note">
-      <h3>体例 <span>EDITORIAL NOTES</span></h3>
-      <p><b>周桶</b>：W1 = 1–7 日，W2 = 8–15 日，W3 = 16–23 日，W4 = 24 日至月末。</p>
-      <p><b>两种时间模式</b>：「同一年周」看某一年某一周的三洲平行时空；「跨年代同周」把历史上所有年份的同一个「月-周」（如 09-W4）聚合起来对照。</p>
-      <p><b>历法</b>：晚清农历与日本旧历以 lunar_python 换算公历，原始标签保留并注明。</p>
-      <p><b>精确度</b>：<span class="badge">确日</span>原文有明确纪日；<span class="badge lunar">农历换算</span>由旧历折算；<span class="badge inferred">AI 推断时间</span>原文无逐日日期，据事件节点或连载段序锚定周桶——点击徽章可展开 <code>inference_basis</code> 依据。</p>
-      <p><b>译文</b>：统一为第一人称中文日记口吻，生僻名物以括号附 5–10 字极简说明。<b>空栏</b>为该洲本周无收录的真实状态，不作补写。</p>
+      <h3>体例与透明化</h3>
+      <p><b>历法与译文</b>：农历与日本旧历经 <code>lunar_python</code> 换算公历并保留原始标签；译文统一为第一人称中文白话，并保留原文折叠对照。</p>
+      <p><b>AI 推断时间</b>：部分无逐日日期的连载或战地记录按事件节点或段序锚定周桶，点击徽章即可查看具体推断依据（<code>inference_basis</code>）。</p>
     </div>
   </section>
 
-  <details class="authors" id="authorBox">
-    <summary>作者与书目索引 · <span style="font-family:var(--sans);font-size:11px;color:var(--ink-3)">点击姓名跳至该作者首则日记</span></summary>
+  <details class="authors">
+    <summary>作者索引（30 位 · 点击姓名跳转至其首则日记）</summary>
     <div class="authorlist" id="authorList"></div>
   </details>
 
   <footer>
-    <span>同一周，三洲日记 · 纯静态离线页面 · data/{year}.json 为唯一数据源，app/data.js 由构建脚本生成</span>
-    <span>来源署名：Project Gutenberg · 维基文库 Wikisource（CC BY-SA 4.0）· 青空文库 Aozora Bunko</span>
-    <span>中文译文及标注「AI 推断时间」的周桶归属由大语言模型辅助生成，原文仅供历史阅读与对照参考</span>
-    <span>← → 切换周 · Esc 收起原文 / 清除过滤</span>
+    <span>1900 日记 · 纯静态离线页面（file:// 可用）· 数据源：data/*.json</span>
+    <span>快捷键：← → 翻阅 1900 逐周 · Esc 收起原文 / 清除搜索</span>
   </footer>
 </div>
-<div class="heat-tip" id="heatTip" hidden></div>
 
 <script src="data.js"></script>
 <script>
 (function(){
 'use strict';
 var DATA = window.DIARY_DATA || {}, INDEX = window.DIARY_INDEX || {};
-var MODE_YEAR = 'year', MODE_CROSS = 'cross';
+var FOCUS_YEAR = 1900;
 var CONT = [
-  {key:'americas', zh:'美洲', en:'THE AMERICAS'},
-  {key:'europe',   zh:'欧洲', en:'EUROPE'},
-  {key:'asia',     zh:'亚洲', en:'ASIA'}
+  {key:'americas', zh:'美洲'},
+  {key:'europe',   zh:'欧洲'},
+  {key:'asia',     zh:'亚洲'}
 ];
 var WDEF = [
   {k:'W1', name:'第 1 周', range:'1–7 日'},
@@ -553,26 +787,32 @@ var MONTH_DAYS = [31,28,31,30,31,30,31,31,30,31,30,31];
 
 var ALL = [];
 Object.keys(DATA).forEach(function(y){ DATA[y].forEach(function(e){ ALL.push(e); }); });
-var BY_WEEK = {}, CROSS_BY_MW = {};
-ALL.forEach(function(e){
-  (BY_WEEK[e.week_key] = BY_WEEK[e.week_key] || []).push(e);
-  (CROSS_BY_MW[e.month_week] = CROSS_BY_MW[e.month_week] || []).push(e);
-});
-var WEEKS = Object.keys(BY_WEEK).sort();
-var MWS = [];
-for (var mi=1; mi<=12; mi++) for (var wi=1; wi<=4; wi++) MWS.push(pad2(mi)+'-W'+wi);
+var BY_WEEK = {};
+ALL.forEach(function(e){ (BY_WEEK[e.week_key] = BY_WEEK[e.week_key] || []).push(e); });
 var YEARS = (INDEX.years || []).map(function(v){ return v.year; }).sort(function(a,b){ return a-b; });
-var YEAR_WEEKS = {};
-WEEKS.forEach(function(w){ var y = parseInt(w.slice(0,4),10); (YEAR_WEEKS[y] = YEAR_WEEKS[y] || []).push(w); });
+var WEEKS_1900 = Object.keys(BY_WEEK).filter(function(w){ return w.indexOf('1900-') === 0; }).sort();
 var AUTHORS = {};
 ALL.forEach(function(e){ (AUTHORS[e.author] = AUTHORS[e.author] || []).push(e); });
 
+var $ = function(id){ return document.getElementById(id); };
 function esc(s){
   return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
   });
 }
-function pad2(n){ return (n<10?'0':'')+n; }
+function pad2(n){ return (n < 10 ? '0' : '') + n; }
+function weekName(k){
+  var m = String(k).slice(-2);
+  for (var i=0;i<WDEF.length;i++) if (WDEF[i].k === m) return WDEF[i].name;
+  return m;
+}
+function weekRange(k){
+  var y = parseInt(k.slice(0,4),10), mo = parseInt(k.slice(5,7),10), w = k.slice(-2);
+  var last = MONTH_DAYS[mo-1];
+  if (mo === 2 && ((y%4===0 && y%100!==0) || y%400===0)) last = 29;
+  var a = {W1:1,W2:8,W3:16,W4:24}[w], b = {W1:7,W2:15,W3:23,W4:last}[w];
+  return y + ' 年 ' + mo + ' 月 ' + a + ' 日 – ' + mo + ' 月 ' + b + ' 日';
+}
 function detectLang(e){
   var o = e.content_orig || '';
   if (String(e.id).indexOf('fr-loti-') === 0) return {k:'fr', n:'法文'};
@@ -583,394 +823,325 @@ function detectLang(e){
   return {k:'en', n:'英文'};
 }
 function weekNum(k){ return parseInt(String(k).replace(/-/g,'').replace('W',''),10) || 0; }
-function weekName(k){
-  var m = String(k).slice(-2);
-  for(var i=0;i<WDEF.length;i++) if(WDEF[i].k===m) return WDEF[i].name;
-  return m;
-}
-function weekRange(k){
-  var y = parseInt(k.slice(0,4),10), mo = parseInt(k.slice(5,7),10), w = k.slice(-2);
-  var last = MONTH_DAYS[mo-1];
-  if (mo===2 && ((y%4===0 && y%100!==0) || y%400===0)) last = 29;
-  var a = {W1:1,W2:8,W3:16,W4:24}[w], b = {W1:7,W2:15,W3:23,W4:last}[w];
-  return y + ' 年 ' + mo + ' 月 ' + a + ' 日 – ' + mo + ' 月 ' + b + ' 日';
-}
-function isEgg(y){ return y < 1860; }
-function contName(k){
-  for (var i=0;i<CONT.length;i++) if (CONT[i].key===k) return CONT[i].zh;
-  return k;
-}
 
 var state = {
-  timeMode: MODE_YEAR, view:'week',
-  week:'1863-07-W2', year:1863, crossMW:'09-W4', query:''
+  section: 'weekly', // 'weekly' (1900 逐周/全年) | 'yearly' (前后年份按年汇总) | 'search' (全库搜索)
+  week1900: WEEKS_1900.indexOf('1900-10-W2') >= 0 ? '1900-10-W2' : (WEEKS_1900[0] || '1900-01-W2'),
+  show1900All: false,
+  summaryYear: DATA['1863'] ? 1863 : (YEARS.filter(function(y){ return y !== FOCUS_YEAR; })[0] || 1900),
+  query: ''
 };
+
 function syncHash(){
   var h = (location.hash || '').replace(/^#/,'');
-  if (/^mm-(0[1-9]|1[0-2])-W[1-4]$/.test(h)) {
-    state.timeMode = MODE_CROSS; state.crossMW = h.slice(3); return true;
+  if (/^1900-(0[1-9]|1[0-2])-W[1-4]$/.test(h) && BY_WEEK[h]){
+    state.section = 'weekly'; state.show1900All = false; state.week1900 = h; return true;
   }
-  if (/^y-\d{4}$/.test(h) && DATA[h.slice(2)]) {
-    state.timeMode=MODE_YEAR; state.view='year'; state.year=parseInt(h.slice(2),10);
-    state.week=(YEAR_WEEKS[state.year] || [state.week])[0];
+  if (h === '1900' || h === 'y-1900'){
+    state.section = 'weekly'; state.show1900All = true; return true;
+  }
+  var m = h.match(/^(?:y-)?(\d{4})$/);
+  if (m && DATA[m[1]]){
+    var yr = parseInt(m[1], 10);
+    if (yr === FOCUS_YEAR){ state.section = 'weekly'; state.show1900All = true; }
+    else { state.section = 'yearly'; state.summaryYear = yr; }
     return true;
   }
-  if (/^\d{4}-(0[1-9]|1[0-2])-W[1-4]$/.test(h) && BY_WEEK[h]) {
-    state.timeMode=MODE_YEAR; state.view='week'; state.week=h;
-    state.year=parseInt(h.slice(0,4),10); return true;
+  if (/^\d{4}-(0[1-9]|1[0-2])-W[1-4]$/.test(h)){
+    var y = parseInt(h.slice(0,4), 10);
+    if (DATA[String(y)]){
+      if (y === FOCUS_YEAR && BY_WEEK[h]){ state.section='weekly'; state.show1900All=false; state.week1900=h; }
+      else { state.section='yearly'; state.summaryYear=y; }
+      return true;
+    }
   }
   return false;
 }
 syncHash();
 
-var $ = function(id){ return document.getElementById(id); };
+function buildStatic(){
+  var n1900 = (DATA['1900'] || []).length;
+  var nOther = ALL.length - n1900;
+  $('statTotal').textContent = ALL.length + ' 则';
+  $('statSub').textContent = '1900 年 ' + n1900 + ' 则 · 其余 ' + (YEARS.length - 1) + ' 年 ' + nOther + ' 则';
 
-/* ---------- 静态控件 ---------- */
-function buildControls(){
-  $('selYear').innerHTML = YEARS.map(function(y){
-    return '<option value="'+y+'">'+y+' 年'+(isEgg(y)?' · 序章':'')+'</option>';
-  }).join('');
-  var months = [1,2,3,4,5,6,7,8,9,10,11,12];
-  $('selMonth').innerHTML = months.map(function(m){ return '<option value="'+m+'">'+m+' 月</option>'; }).join('');
-  $('selWeek').innerHTML = WDEF.map(function(w){ return '<option value="'+w.k+'">'+w.name+'（'+w.range+'）</option>'; }).join('');
-  $('selCrossMonth').innerHTML = months.map(function(m){ return '<option value="'+m+'">'+m+' 月</option>'; }).join('');
-  $('selCrossWeek').innerHTML = WDEF.map(function(w){ return '<option value="'+w.k+'">'+w.name+'（'+w.range+'）</option>'; }).join('');
-  $('yearRail').innerHTML = YEARS.map(function(y, i){
-    var sep = (i>0 && y>=1860 && YEARS[i-1]<1860) ? '<div class="rail-sep"></div>' : '';
-    var n = (DATA[String(y)] || []).length;
-    return sep + '<button class="ychip'+(isEgg(y)?' pre':'')+'" data-year="'+y+'" title="'+y+' 年 · '+n+' 则">'
-      + '<span class="y">'+y+'</span><span class="n">'+n+' 则</span></button>';
-  }).join('');
+  var pre = YEARS.filter(function(y){ return y < FOCUS_YEAR; });
+  var post = YEARS.filter(function(y){ return y > FOCUS_YEAR; });
+  function groupHTML(title, arr){
+    return '<div class="ygroup"><div class="ygroup-title">' + title + '</div><div class="ychips">'
+      + arr.map(function(y){
+          var n = (DATA[String(y)] || []).length;
+          return '<button type="button" class="ychip'+(n>=15?' dense':'')+'" data-year="'+y+'">'
+            + y + '<small>(' + n + ')</small></button>';
+        }).join('') + '</div></div>';
+  }
+  $('yearGroups').innerHTML =
+    groupHTML('1900 年之前（1660—1899 · 共 ' + pre.length + ' 个年份）', pre) +
+    groupHTML('1900 年之后（1901—1912 · 共 ' + post.length + ' 个年份）', post);
 
-  var langs = {}, au = {};
-  ALL.forEach(function(e){ langs[detectLang(e).k] = 1; au[e.author] = 1; });
-  $('statTotal').textContent = ALL.length;
-  $('statSub').textContent = YEARS.length + ' 个年份 / ' + Object.keys(au).length + ' 位作者 / ' + Object.keys(langs).length + ' 种语言';
   $('authorList').innerHTML = CONT.map(function(c){
     var names = Object.keys(AUTHORS).filter(function(a){ return AUTHORS[a][0].continent === c.key; });
     names.sort(function(a,b){ return AUTHORS[b].length - AUTHORS[a].length || a.localeCompare(b,'zh'); });
     return '<div class="agroup" style="--c:var(--'+c.key+')"><h4>'+c.zh+'</h4>'
       + names.map(function(a){
-          return '<button data-author="'+esc(a)+'">'+esc(a)+' <small>('+AUTHORS[a].length+')</small></button>';
+          return '<button type="button" data-author="'+esc(a)+'">'+esc(a)+' <small>('+AUTHORS[a].length+')</small></button>';
         }).join('') + '</div>';
   }).join('');
 }
 
-/* ---------- 卡片 ---------- */
-function cardHTML(e){
+function renderWeekTimeline(){
+  var html = '';
+  for (var m = 1; m <= 12; m++){
+    var mCount = 0;
+    var btns = '';
+    for (var w = 1; w <= 4; w++){
+      var wk = '1900-' + pad2(m) + '-W' + w;
+      var arr = BY_WEEK[wk] || [];
+      mCount += arr.length;
+      var cs = {};
+      arr.forEach(function(e){ cs[e.continent] = 1; });
+      var full3 = Object.keys(cs).length === 3;
+      var sel = !state.show1900All && state.week1900 === wk;
+      var tip = '1900 年 ' + m + ' 月第 ' + w + ' 周：' + arr.length + ' 则' + (full3 ? '（三洲全齐）' : '');
+      btns += '<button type="button" class="wbtn'+(full3?' full3':'')+(sel?' on':'')+'" '
+        + (arr.length ? '' : 'disabled ') + 'data-wk="'+wk+'" title="'+esc(tip)+'">W'+w+'</button>';
+    }
+    html += '<div class="mblock"><div class="mblock-head">'+m+' 月<span>'+(mCount?mCount+' 则':'—')+'</span></div>'
+      + '<div class="wbtns">'+btns+'</div></div>';
+  }
+  $('weekTimeline').innerHTML = html;
+}
+
+function cardHTML(e, showYearBadge){
   var lang = detectLang(e);
   var lunar = /农历|旧历/.test(e.original_date_label || '');
-  var badges = '<span class="badge lang">'+lang.n+'</span>';
+  var badges = '<span class="badge">'+lang.n+'</span>';
+  if (showYearBadge) badges += '<span class="badge">'+esc(e.week_key)+'</span>';
   var basisPanel = '';
   if (e.date_precision === 'inferred'){
     var basis = e.inference_basis || '';
-    badges += '<button type="button" class="badge inferred basis-btn" data-basis-toggle aria-expanded="false" title="AI 推断时间 · 点击展开推断依据">AI 推断时间 ▾</button>';
+    badges += '<button type="button" class="badge inferred" data-basis-toggle aria-expanded="false" title="点击展开推断依据">AI 推断时间 ▾</button>';
     basisPanel = '<div class="basis-panel" hidden><b>推断依据</b>：'+esc(basis)
-      + '<br><span style="font-size:10.5px;color:var(--ink-3)">该条原文无逐日日期，周桶由上述锚点推定。</span></div>';
+      + '（原文无逐日日期，周桶由此锚点推定）</div>';
+  } else if (lunar){
+    badges += '<span class="badge lunar">农历换算</span>';
+  } else {
+    badges += '<span class="badge">确日</span>';
   }
-  else if (lunar) badges += '<span class="badge lunar" title="原文为农历/旧历纪日，已换算公历">农历换算</span>';
-  else badges += '<span class="badge" title="原文有明确纪日">确日</span>';
   return '<article class="card" id="card-'+esc(e.id)+'">'
     + '<div class="author">'+esc(e.author)+'</div>'
     + '<div class="work">《'+esc(e.work_title)+'》</div>'
-    + '<div class="meta"><span class="loc">'+esc(e.location)+'</span><span class="date">'+esc(e.original_date_label)+'</span></div>'
+    + '<div class="meta"><span>'+esc(e.location)+'</span><span>'+esc(e.original_date_label)+'</span></div>'
     + '<div class="badges">'+badges+'</div>'
     + basisPanel
     + '<p class="zh">'+esc(e.content_zh)+'</p>'
-    + '<details class="orig"><summary>原文 · '+lang.n+'<span class="toggle">展开对照</span></summary>'
+    + '<details class="orig"><summary>原文对照 · '+lang.n+'<span>展开 / 收起</span></summary>'
     + '<p lang="'+lang.k+'">'+esc(e.content_orig)+'</p></details>'
-    + '<div class="card-foot"><span>'+esc(e.week_key)+'</span><span>'+esc(e.id)+'</span></div>'
     + '</article>';
 }
 
-function emptyHTML(c, yearList){
-  var near = null, best = 1e9;
-  (yearList || []).forEach(function(e){
-    if (e.continent !== c.key) return;
-    var d = Math.abs(weekNum(e.week_key) - weekNum(state.week));
-    if (d < best) { best = d; near = e; }
-  });
-  var hint = near
-    ? '<div class="near">本年此洲最近一则：'+esc(near.author)+' · '+esc(near.week_key)
-      + ' <button data-jump="'+esc(near.week_key)+'">前往 →</button></div>'
-    : '<div class="near">该年此洲暂无收录</div>';
-  return '<div class="empty"><p class="mark">—</p><p>本周此洲暂无收录</p>'
-    + '<p style="font-size:11.5px;margin-top:6px;color:var(--ink-3)">史料留白，未作补写</p>' + hint + '</div>';
-}
-
-/* ---------- 过滤 ---------- */
 function matchQuery(e){
   var q = state.query;
   if (!q) return true;
   var hay = [e.content_zh, e.content_orig, e.author, e.work_title, e.location,
-             e.original_date_label, e.week_key, e.id].join(' ').toLowerCase();
+             e.original_date_label, e.week_key].join(' ').toLowerCase();
   return hay.indexOf(q) >= 0;
 }
 
-/* ---------- 热力矩阵 ---------- */
-function density(mw, y){
-  var arr = (y == null) ? (CROSS_BY_MW[mw] || []) : (BY_WEEK[y+'-'+mw] || []);
-  var cs = [];
-  CONT.forEach(function(c){
-    for (var i=0;i<arr.length;i++) if (arr[i].continent === c.key){ cs.push(c.zh); break; }
-  });
-  return {n:arr.length, cs:cs, lv:cs.length};
-}
-function renderHeat(){
-  var cross = state.timeMode === MODE_CROSS;
-  var y = cross ? null : state.year;
-  $('heatYear').textContent = cross ? '跨年代（全部年份）' : (state.year + ' 年');
-  var sel = cross ? state.crossMW : state.week.slice(5);
-  var html = '<div></div>' + WDEF.map(function(w){
-    return '<div class="heat-whead">'+w.k+'</div>';
-  }).join('');
-  for (var m=1; m<=12; m++){
-    var mw0 = pad2(m);
-    html += '<div class="heat-mlabel">'+m+' 月</div>';
-    for (var w=1; w<=4; w++){
-      var mw = mw0+'-W'+w;
-      var d = density(mw, y);
-      var label = cross
-        ? (m+' 月 '+weekName('W'+w).replace('第 ','' ).replace(' 周','') + '周（跨年代）')
-        : (state.year+' 年 '+m+' 月 '+weekName('W'+w));
-      var tip = label + ' · ' + d.n + ' 则 · ' + d.lv + '/3 洲覆盖'
-        + (d.cs.length ? '（'+d.cs.join(' / ')+'）' : '（无收录）');
-      html += '<button class="heatcell lv'+d.lv+(mw===sel?' sel':'')+'" '
-        + 'data-mw="'+mw+'" data-y="'+(cross?'':state.year)+'" title="'+esc(tip)+'">'
-        + '<span>'+w+'</span><span class="hc-n">'+d.n+'</span></button>';
-    }
+function emptyHTML(c, yearPool){
+  if (state.query) return '<div class="empty-quiet">此洲无匹配「'+esc(state.query)+'」的条目</div>';
+  if (state.section === 'weekly' && !state.show1900All){
+    var near = null, best = 1e9;
+    yearPool.forEach(function(e){
+      if (e.continent !== c.key) return;
+      var d = Math.abs(weekNum(e.week_key) - weekNum(state.week1900));
+      if (d < best){ best = d; near = e; }
+    });
+    return '<div class="empty-quiet">本周此洲无收录。'
+      + (near ? '<br>1900 年最近一则：'+esc(near.author)+'（'+esc(near.week_key)+'）<button type="button" data-jump-wk="'+esc(near.week_key)+'">前往</button>' : '')
+      + '</div>';
   }
-  $('heatGrid').innerHTML = html;
+  return '<div class="empty-quiet">该年此洲暂无收录</div>';
 }
 
-/* ---------- 渲染 ---------- */
 function render(){
-  var cross = state.timeMode === MODE_CROSS;
-  var isYear = !cross && state.view === 'year';
-  var base = cross ? (CROSS_BY_MW[state.crossMW] || [])
-            : isYear ? (DATA[String(state.year)] || [])
-            : (BY_WEEK[state.week] || []);
+  var isWeekly = state.section === 'weekly';
+  var isSearch = state.section === 'search';
+
+  $('tabWeekly').classList.toggle('active', isWeekly);
+  $('tabYearly').classList.toggle('active', state.section === 'yearly');
+  $('weeklyPanel').hidden = !isWeekly;
+  $('yearlyPanel').hidden = state.section !== 'yearly';
+  $('btnClearSearch').disabled = !state.query;
+
+  var base = [];
+  if (isSearch){
+    base = ALL;
+  } else if (isWeekly){
+    base = state.show1900All ? (DATA['1900'] || []) : (BY_WEEK[state.week1900] || []);
+  } else {
+    base = DATA[String(state.summaryYear)] || [];
+  }
   var list = base.slice().sort(function(a,b){
     return a.week_key.localeCompare(b.week_key) || a.id.localeCompare(b.id);
   });
-  var total = list.length;
   var shown = state.query ? list.filter(matchQuery) : list;
+  var globalHits = state.query ? ALL.filter(matchQuery).length : 0;
 
-  /* 顶部当前位置 */
-  $('curYear').textContent = cross ? '跨年代' : (isYear ? state.year : state.week.slice(0,4));
-  $('curYearUnit').textContent = cross ? ' · ' : (isYear ? ' 年 ' : ' 年 ');
-  $('curMonth').textContent = cross ? parseInt(state.crossMW.slice(0,2),10)
-                                    : (isYear ? '' : parseInt(state.week.slice(5,7),10));
-  $('curMonthUnit').textContent = (cross || !isYear) ? ' 月 · ' : ' · ';
-  $('curWeek').textContent = cross ? weekName(state.crossMW) : (isYear ? '全年总览' : weekName(state.week));
-  $('curRange').textContent = cross
-    ? (new Set((CROSS_BY_MW[state.crossMW]||[]).map(function(e){return e.week_key.slice(0,4);})).size)
-      + ' 个年份 · 共 ' + total + ' 则（同一「'+state.crossMW+'」跨年代聚合）'
-    : isYear
-      ? (YEAR_WEEKS[state.year] || []).length + ' 个有记录的周桶 · 共 ' + total + ' 则'
-      : weekRange(state.week);
-
-  /* 模式控件 */
-  $('btnModeYear').classList.toggle('active', !cross);
-  $('btnModeCross').classList.toggle('active', cross);
-  $('yearControls').hidden = cross;
-  $('crossControls').hidden = !cross;
-  $('selYear').disabled = cross;
-  $('selMonth').disabled = cross || isYear;
-  $('selWeek').disabled = cross || isYear;
-  $('btnYearView').disabled = cross;
-  $('btnYearView').textContent = isYear ? '返回周视图' : '本年总览';
-  $('btnYearView').classList.toggle('active', isYear);
-  $('selYear').value = isYear ? state.year : parseInt(state.week.slice(0,4),10);
-  $('selMonth').value = parseInt(state.week.slice(5,7),10);
-  $('selWeek').value = state.week.slice(-2);
-  $('selCrossMonth').value = parseInt(state.crossMW.slice(0,2),10);
-  $('selCrossWeek').value = state.crossMW.slice(-2);
-
-  /* 前后周按钮 */
-  var idx = cross ? MWS.indexOf(state.crossMW) : WEEKS.indexOf(state.week);
+  /* 1900 周导航条状态 */
+  var idx = WEEKS_1900.indexOf(state.week1900);
   $('btnPrev').disabled = idx <= 0;
-  $('btnNext').disabled = idx < 0 || idx >= (cross ? MWS.length : WEEKS.length) - 1;
+  $('btnNext').disabled = idx < 0 || idx >= WEEKS_1900.length - 1;
+  $('btn1900All').classList.toggle('active', state.show1900All);
+  $('btn1900All').textContent = state.show1900All ? '返回 1900 逐周' : '1900 全年汇总';
+  $('curTitle').textContent = state.show1900All
+    ? '1900 年 · 全年汇总'
+    : '1900 年 ' + parseInt(state.week1900.slice(5,7),10) + ' 月 · ' + weekName(state.week1900);
+  $('curSub').textContent = state.show1900All
+    ? '共 ' + (DATA['1900'] || []).length + ' 则，覆盖 ' + WEEKS_1900.length + ' 周'
+    : weekRange(state.week1900);
 
-  /* 标题 */
-  $('viewTitle').textContent = cross
-    ? '跨年代同周 · ' + state.crossMW
-    : isYear ? state.year + ' 年 · 全年总览'
-             : state.week + ' · ' + weekName(state.week);
-  $('viewHint').textContent = cross
-    ? '聚合历史上所有年份的同一个「月-周」，按年份正序排在对应大洲栏内。'
-    : isYear ? '按洲分栏、按周分组，展开该年全部收录。'
-             : '三洲并置；空栏表示该周该洲无收录，并非遗漏。';
-  var cc = {};
-  shown.forEach(function(e){ cc[e.continent] = (cc[e.continent]||0)+1; });
-  $('viewCount').textContent = (cross ? '该周 ' : isYear ? '本年 ' : '本周 ')
-    + shown.length + (state.query ? ' / ' + total : '') + ' 则 · '
-    + Object.keys(cc).length + '/3 洲有记录';
-  $('searchInfo').textContent = state.query
-    ? '过滤「'+state.query+'」· 命中 ' + shown.length + ' 则'
-    : '';
-  $('btnClearSearch').disabled = !state.query;
-
-  /* 彩蛋 / 跨年代说明 */
-  var y = cross ? null : parseInt(String(isYear ? state.year : state.week.slice(0,4)),10);
-  var egg = $('eggNote');
-  if (!cross && y === 1660){
-    egg.hidden = false;
-    egg.innerHTML = '<b>✦ 彩蛋 · 1660</b>　佩皮斯日记连续六则（1 月 2–7 日），比主轴早两百年，用于验证「年—月—周」周桶对任何时代逐日文本都成立。';
-  } else if (!cross && isEgg(y)){
-    egg.hidden = false;
-    egg.innerHTML = '<b>✦ 序章</b>　' + y + ' 年早于 1860 年主轴，时间轴上以虚线框标出；此时的日记尚未进入三洲同频的年代。';
-  } else { egg.hidden = true; }
-  var cn = $('crossNote');
-  if (cross){
-    var years = {};
-    base.forEach(function(e){ years[e.week_key.slice(0,4)] = 1; });
-    cn.hidden = false;
-    cn.innerHTML = '<b>跨年代同周视图</b>　此处把 <b>' + state.crossMW + '</b> 这一「月-周」在 '
-      + Object.keys(years).length + ' 个年份里的三洲日记并置。密度热力矩阵同步切换为跨年代聚合；'
-      + '点击矩阵格子可直接跳转另一个「月-周」，点击上方「同一年周」返回真实年份切片。';
-  } else { cn.hidden = true; }
-
-  Array.prototype.forEach.call(document.querySelectorAll('.ychip'), function(b){
-    b.classList.toggle('on', !cross && parseInt(b.getAttribute('data-year'),10) === y);
+  Array.prototype.forEach.call(document.querySelectorAll('#yearGroups .ychip'), function(b){
+    b.classList.toggle('on', state.section === 'yearly' && parseInt(b.getAttribute('data-year'),10) === state.summaryYear);
   });
 
-  /* 三洲栏 */
-  var yearPool = cross ? [] : (DATA[String(y)] || []);
+  /* 视图标题 */
+  if (isSearch){
+    $('viewTitle').textContent = '全库检索结果';
+    $('viewHint').textContent = '覆盖 1660—1912 全部 50 个年份。';
+  } else if (isWeekly && !state.show1900All){
+    $('viewTitle').textContent = state.week1900 + ' · ' + weekName(state.week1900);
+    $('viewHint').textContent = '1900 逐周主轴 · 三洲同屏对照。';
+  } else if (isWeekly && state.show1900All){
+    $('viewTitle').textContent = '1900 年 · 全年汇总';
+    $('viewHint').textContent = '按美洲、欧洲、亚洲分栏通读 1900 年全部收录。';
+  } else {
+    $('viewTitle').textContent = state.summaryYear + ' 年 · 年度汇总';
+    $('viewHint').textContent = state.summaryYear < 1900
+      ? '1900 年前历史年份，按整年汇总阅读。'
+      : '1900 年后历史年份，按整年汇总阅读。';
+  }
+
+  var cc = {};
+  shown.forEach(function(e){ cc[e.continent] = 1; });
+  $('viewCount').textContent = '显示 ' + shown.length + (state.query ? ' / ' + list.length : '') + ' 则 · '
+    + Object.keys(cc).length + '/3 洲';
+
+  /* 提示横幅（搜索或快捷返回） */
+  var banner = $('viewBanner');
+  if (isSearch){
+    banner.hidden = false;
+    banner.innerHTML = '<span>当前正在全库 436 则中搜索「<b>'+esc(state.query)+'</b>」，共命中 <b>'+shown.length+'</b> 则。</span>'
+      + '<button type="button" class="btn" id="btnBack1900">返回 1900 逐周</button>';
+  } else if (state.query && shown.length < globalHits){
+    banner.hidden = false;
+    banner.innerHTML = '<span>当前视图命中 <b>'+shown.length+'</b> 则；全库（1660—1912）共有 <b>'+globalHits+'</b> 则匹配「'+esc(state.query)+'」。</span>'
+      + '<button type="button" class="btn" id="btnGlobalSearch">查看全库 '+globalHits+' 则</button>';
+  } else if (state.section === 'yearly'){
+    banner.hidden = false;
+    banner.innerHTML = '<span>正在阅读 <b>'+state.summaryYear+' 年</b> 年度汇总（共 '+list.length+' 则）。</span>'
+      + '<button type="button" class="btn" id="btnBack1900">← 返回 1900 逐周主轴</button>';
+  } else {
+    banner.hidden = true;
+  }
+
+  /* 三洲分栏内容 */
+  var groupByWeek = isSearch || (isWeekly && state.show1900All) || (state.section === 'yearly' && list.length >= 12);
+  var yearPool = isWeekly ? (DATA['1900'] || []) : list;
   var lanes = CONT.map(function(c){
     var arr = shown.filter(function(e){ return e.continent === c.key; });
-    var body;
+    var body = '';
     if (!arr.length){
-      body = state.query
-        ? '<div class="empty"><p class="mark">—</p><p>本洲没有匹配「'+esc(state.query)+'」的条目</p></div>'
-        : cross ? '<div class="empty"><p class="mark">—</p><p>该「月-周」此洲暂无收录</p></div>'
-        : isYear ? '<div class="empty"><p class="mark">—</p><p>该年此洲暂无收录</p></div>'
-                 : emptyHTML(c, yearPool);
-    } else if (cross){
-      var groups = {};
-      arr.forEach(function(e){ var yy = e.week_key.slice(0,4); (groups[yy] = groups[yy] || []).push(e); });
-      body = Object.keys(groups).sort().map(function(yy){
-        return '<div class="weektag"><span>'+yy+' 年 · '+esc(state.crossMW)+'</span><span>'+groups[yy].length+' 则</span></div>'
-          + groups[yy].map(cardHTML).join('');
-      }).join('');
-    } else if (isYear){
-      body = '';
+      body = emptyHTML(c, yearPool);
+    } else if (groupByWeek){
       var lastW = '';
       arr.forEach(function(e){
         if (e.week_key !== lastW){
-          body += '<div class="weektag"><span>'+esc(e.week_key)+' · '+esc(weekName(e.week_key))+'</span><span>'
-            + esc(weekRange(e.week_key).split(' 年 ')[1] || '')+'</span></div>';
+          body += '<div class="weektag"><span>'+esc(e.week_key)+'</span><span>'+esc(e.original_date_label.slice(0,18))+'</span></div>';
           lastW = e.week_key;
         }
-        body += cardHTML(e);
+        body += cardHTML(e, isSearch);
       });
     } else {
-      body = arr.map(cardHTML).join('');
+      body = arr.map(function(e){ return cardHTML(e, false); }).join('');
     }
     return '<article class="lane" data-continent="'+c.key+'">'
-      + '<div class="lane-head"><span class="num">'+arr.length+' 则</span>'
-      + '<span class="zh">'+c.zh+'</span><span class="en">'+c.en+'</span></div>'
+      + '<div class="lane-head"><span class="zh">'+c.zh+'</span><span class="num">'+arr.length+' 则</span></div>'
       + body + '</article>';
   });
-  $('triptych').innerHTML = (shown.length === 0 ? noResultHTML() : '') + lanes.join('');
-  renderHeat();
-  writeHash();
-}
 
-function noResultHTML(){
-  var near = WEEKS.reduce(function(best,w){
-    var d = Math.abs(weekNum(w) - weekNum(state.week));
-    return (!best || d < best.d) ? {w:w,d:d} : best;
-  }, null);
-  return '<div class="noresult"><h3>没有匹配的日记</h3>'
-    + '<p>' + (state.query
-        ? '当前过滤词「'+esc(state.query)+'」在本次视图内没有命中。可清除过滤，或换个关键词。'
-        : '共 ' + WEEKS.length + ' 个周桶有日记；可跳到时间上最接近的一周。') + '</p>'
-    + (state.query ? '<button data-clear-query>清除过滤</button>' : '')
-    + '<button data-jump="'+esc(near.w)+'">前往 '+esc(near.w)+'</button></div>';
-}
-
-function writeHash(){
-  var h = state.timeMode === MODE_CROSS ? '#mm-' + state.crossMW
-        : state.view === 'year' ? '#y-' + state.year : '#' + state.week;
-  try { history.replaceState(null, '', h); } catch(err) { /* file:// 下忽略 */ }
-}
-function scrollTop(){ window.scrollTo({top:0, behavior:'smooth'}); }
-
-/* ---------- 行为 ---------- */
-function step(n){
-  if (state.timeMode === MODE_CROSS){
-    var i = MWS.indexOf(state.crossMW); if (i < 0) i = 0;
-    state.crossMW = MWS[Math.max(0, Math.min(MWS.length-1, i+n))];
-    render(); scrollTop(); return;
+  if (shown.length === 0){
+    $('triptych').innerHTML = '<div class="noresult"><h3>没有匹配的日记</h3>'
+      + '<p>当前过滤词「'+esc(state.query)+'」在本视图内没有结果。'
+      + (globalHits > 0 ? '全库中共有 '+globalHits+' 则匹配。' : '') + '</p>'
+      + '<div class="noresult-actions">'
+      + (globalHits > 0 && !isSearch ? '<button type="button" class="btn active" id="btnNoResGlobal">查看全库 '+globalHits+' 则</button>' : '')
+      + '<button type="button" class="btn" id="btnNoResClear">清除搜索</button>'
+      + '</div></div>';
+  } else {
+    $('triptych').innerHTML = lanes.join('');
   }
-  var j = WEEKS.indexOf(state.week); if (j < 0) j = 0;
-  var k = Math.max(0, Math.min(WEEKS.length-1, j+n));
-  state.view='week'; state.week = WEEKS[k]; state.year = parseInt(state.week.slice(0,4),10);
-  render(); scrollTop();
-}
-function jump(w){
-  if (!BY_WEEK[w]) return;
-  state.timeMode=MODE_YEAR; state.view='week'; state.week=w;
-  state.year=parseInt(w.slice(0,4),10); render(); scrollTop();
-}
-function pickWeek(){
-  var y = parseInt($('selYear').value,10), m = parseInt($('selMonth').value,10), w = $('selWeek').value;
-  state.timeMode=MODE_YEAR; state.view='week'; state.year=y; state.week = y+'-'+pad2(m)+'-'+w;
-  render();
-}
-function pickCross(){
-  var m = parseInt($('selCrossMonth').value,10), w = $('selCrossWeek').value;
-  state.timeMode=MODE_CROSS; state.crossMW = pad2(m)+'-'+w;
-  render();
-}
-function pickYear(y){
-  state.timeMode=MODE_YEAR; state.view='week'; state.year = y;
-  state.week = (YEAR_WEEKS[y] || [state.week])[0];
-  render();
-  var chip = document.querySelector('.ychip[data-year="'+y+'"]');
-  if (chip && chip.scrollIntoView) chip.scrollIntoView({block:'nearest', inline:'center', behavior:'smooth'});
-  scrollTop();
-}
-function setMode(m){
-  state.timeMode = m;
-  if (m === MODE_YEAR) state.view = 'week';
-  render(); scrollTop();
+
+  renderWeekTimeline();
+  var h = isWeekly ? (state.show1900All ? '#1900' : '#' + state.week1900)
+        : state.section === 'yearly' ? '#y-' + state.summaryYear : '';
+  if (h) try { history.replaceState(null, '', h); } catch(err){}
 }
 
-$('btnPrev').addEventListener('click', function(){ step(-1); });
-$('btnNext').addEventListener('click', function(){ step(1); });
-$('btnRandom').addEventListener('click', function(){
-  if (WEEKS.length <= 1) return jump(WEEKS[0]);
-  var next = state.week;
-  while (next === state.week) next = WEEKS[Math.floor(Math.random()*WEEKS.length)];
-  jump(next);
+function step1900(d){
+  var i = WEEKS_1900.indexOf(state.week1900);
+  if (i < 0) i = 0;
+  var next = Math.max(0, Math.min(WEEKS_1900.length - 1, i + d));
+  state.section = 'weekly'; state.show1900All = false; state.week1900 = WEEKS_1900[next];
+  render();
+}
+
+$('tabWeekly').addEventListener('click', function(){
+  state.section = 'weekly'; render();
 });
-$('btnModeYear').addEventListener('click', function(){ setMode(MODE_YEAR); });
-$('btnModeCross').addEventListener('click', function(){ setMode(MODE_CROSS); });
-$('btnYearView').addEventListener('click', function(){
-  if (state.timeMode === MODE_CROSS) return;
-  state.view = state.view === 'year' ? 'week' : 'year';
-  if (state.view === 'year') state.year = parseInt(state.week.slice(0,4),10);
+$('tabYearly').addEventListener('click', function(){
+  state.section = 'yearly'; render();
+});
+$('btnPrev').addEventListener('click', function(){ step1900(-1); });
+$('btnNext').addEventListener('click', function(){ step1900(1); });
+$('btn1900All').addEventListener('click', function(){
+  state.section = 'weekly'; state.show1900All = !state.show1900All; render();
+});
+$('btnRandom').addEventListener('click', function(){
+  if (WEEKS_1900.length <= 1) return;
+  var next = state.week1900;
+  while (next === state.week1900) next = WEEKS_1900[Math.floor(Math.random()*WEEKS_1900.length)];
+  state.section = 'weekly'; state.show1900All = false; state.week1900 = next;
   render();
 });
-$('selYear').addEventListener('change', function(){
-  var y = parseInt(this.value,10);
-  if (state.view === 'year'){ state.year=y; state.week=(YEAR_WEEKS[y]||[state.week])[0]; render(); }
-  else pickYear(y);
+$('weekTimeline').addEventListener('click', function(ev){
+  var b = ev.target.closest('[data-wk]');
+  if (!b || b.disabled) return;
+  state.section = 'weekly'; state.show1900All = false; state.week1900 = b.getAttribute('data-wk');
+  render();
 });
-$('selMonth').addEventListener('change', pickWeek);
-$('selWeek').addEventListener('change', pickWeek);
-$('selCrossMonth').addEventListener('change', pickCross);
-$('selCrossWeek').addEventListener('change', pickCross);
+$('yearGroups').addEventListener('click', function(ev){
+  var b = ev.target.closest('[data-year]');
+  if (!b) return;
+  state.section = 'yearly'; state.summaryYear = parseInt(b.getAttribute('data-year'), 10);
+  render();
+});
 $('searchInput').addEventListener('input', function(){
-  state.query = this.value.trim().toLowerCase(); render();
+  state.query = this.value.trim().toLowerCase();
+  if (!state.query && state.section === 'search') state.section = 'weekly';
+  render();
 });
 $('btnClearSearch').addEventListener('click', function(){
-  $('searchInput').value=''; state.query=''; render();
+  $('searchInput').value = ''; state.query = '';
+  if (state.section === 'search') state.section = 'weekly';
+  render();
 });
-$('yearRail').addEventListener('click', function(ev){
-  var b = ev.target.closest('.ychip'); if (b) pickYear(parseInt(b.getAttribute('data-year'),10));
+$('viewBanner').addEventListener('click', function(ev){
+  if (ev.target.id === 'btnGlobalSearch'){ state.section = 'search'; render(); }
+  else if (ev.target.id === 'btnBack1900'){
+    if (state.section === 'search'){ $('searchInput').value = ''; state.query = ''; }
+    state.section = 'weekly'; state.show1900All = false; render();
+  }
 });
 $('triptych').addEventListener('click', function(ev){
   var bt = ev.target.closest('[data-basis-toggle]');
@@ -983,55 +1154,53 @@ $('triptych').addEventListener('click', function(ev){
     }
     return;
   }
-  var b = ev.target.closest('[data-jump]'); if (b) jump(b.getAttribute('data-jump'));
-  var cq = ev.target.closest('[data-clear-query]');
-  if (cq){ $('searchInput').value=''; state.query=''; render(); }
+  var jw = ev.target.closest('[data-jump-wk]');
+  if (jw){
+    state.section = 'weekly'; state.show1900All = false; state.week1900 = jw.getAttribute('data-jump-wk');
+    render(); return;
+  }
+  if (ev.target.id === 'btnNoResGlobal'){ state.section = 'search'; render(); }
+  else if (ev.target.id === 'btnNoResClear'){
+    $('searchInput').value = ''; state.query = '';
+    if (state.section === 'search') state.section = 'weekly';
+    render();
+  }
 });
 $('authorList').addEventListener('click', function(ev){
-  var b = ev.target.closest('[data-author]'); if (!b) return;
+  var b = ev.target.closest('[data-author]');
+  if (!b) return;
   var a = b.getAttribute('data-author');
   var e = AUTHORS[a].slice().sort(function(x,y){ return x.week_key.localeCompare(y.week_key); })[0];
-  jump(e.week_key);
-  setTimeout(function(){
-    var c = document.getElementById('card-'+e.id);
-    if (c) c.scrollIntoView({behavior:'smooth', block:'center'});
-  }, 220);
-});
-$('heatGrid').addEventListener('click', function(ev){
-  var b = ev.target.closest('.heatcell'); if (!b) return;
-  var mw = b.getAttribute('data-mw');
-  if (state.timeMode === MODE_CROSS){ state.crossMW = mw; }
-  else {
-    var y = b.getAttribute('data-y');
-    state.timeMode=MODE_YEAR; state.view='week';
-    state.week = y+'-'+mw; state.year = parseInt(y,10);
+  var yr = parseInt(e.week_key.slice(0,4), 10);
+  if (yr === FOCUS_YEAR){
+    state.section = 'weekly'; state.show1900All = false; state.week1900 = e.week_key;
+  } else {
+    state.section = 'yearly'; state.summaryYear = yr;
   }
-  render(); scrollTop();
+  render();
+  setTimeout(function(){
+    var c = document.getElementById('card-' + e.id);
+    if (c) c.scrollIntoView({behavior:'smooth', block:'center'});
+  }, 150);
 });
-var tip = $('heatTip');
-function showTip(ev){
-  var b = ev.target.closest ? ev.target.closest('.heatcell') : null;
-  if (!b){ tip.hidden = true; return; }
-  tip.textContent = b.getAttribute('title') || '';
-  tip.hidden = false;
-  tip.style.left = Math.min(ev.clientX + 14, window.innerWidth - 280) + 'px';
-  tip.style.top = Math.min(ev.clientY + 16, window.innerHeight - 64) + 'px';
-}
-$('heatGrid').addEventListener('mouseover', showTip);
-$('heatGrid').addEventListener('mousemove', showTip);
-$('heatGrid').addEventListener('mouseout', function(){ tip.hidden = true; });
 document.addEventListener('keydown', function(ev){
   if (/^(INPUT|SELECT|TEXTAREA)$/.test(ev.target.tagName)) return;
-  if (ev.key === 'ArrowLeft') step(-1);
-  else if (ev.key === 'ArrowRight') step(1);
-  else if (ev.key === 'Escape') {
+  if (state.section === 'weekly' && !state.show1900All){
+    if (ev.key === 'ArrowLeft'){ step1900(-1); return; }
+    if (ev.key === 'ArrowRight'){ step1900(1); return; }
+  }
+  if (ev.key === 'Escape'){
     Array.prototype.forEach.call(document.querySelectorAll('.orig[open]'), function(d){ d.open = false; });
-    if (state.query){ $('searchInput').value=''; state.query=''; render(); }
+    if (state.query){
+      $('searchInput').value = ''; state.query = '';
+      if (state.section === 'search') state.section = 'weekly';
+      render();
+    }
   }
 });
 window.addEventListener('hashchange', function(){ if (syncHash()) render(); });
 
-buildControls();
+buildStatic();
 render();
 })();
 </script>

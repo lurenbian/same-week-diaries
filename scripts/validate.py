@@ -230,12 +230,13 @@ else:
         warn('未找到 node，跳过 JS 语法检查')
 
 TOKENS = {
-    'selYear': '年份选择器', 'selMonth': '月份选择器', 'selWeek': '周选择器',
-    'yearRail': '年份轨道', 'triptych': '三洲同屏容器', 'btnYearView': '年度视图按钮',
-    'btnModeYear': '同一年周模式', 'btnModeCross': '跨年代同周模式',
-    'selCrossMonth': '跨年代月份', 'selCrossWeek': '跨年代周',
-    'heatGrid': '12×4 热力矩阵', 'searchInput': '关键词/作者过滤框',
-    'inference_basis': '推断依据展示', 'MODE_CROSS': '双模式状态常量',
+    'tabWeekly': '1900 逐周主轴入口',
+    'tabYearly': '前后年份汇总入口',
+    'weekTimeline': '1900 周时间轴',
+    'yearGroups': '前后年份汇总列表',
+    'triptych': '三洲同屏容器',
+    'searchInput': '关键词/作者过滤框',
+    'inference_basis': '推断依据展示',
 }
 for tok, desc in TOKENS.items():
     if tok not in html:
