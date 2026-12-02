@@ -1,5 +1,7 @@
 # 同一周，三洲日记（1660—1912）
 
+[![一键进入阅读](https://img.shields.io/badge/%F0%9F%93%96_%E4%B8%80%E9%94%AE%E8%BF%9B%E5%85%A5%E5%8F%AF%E8%AF%BB%E7%8A%B6%E6%80%81-%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-9b3229?style=for-the-badge)](https://lurenbian.github.io/same-week-diaries/)
+
 一个**纯静态、零服务端**的「跨时空三洲历史日记周历」。点击任意 *年-月-周*，即可同屏阅读同一周里【美洲】【欧洲】【亚洲】真实历史人物的私人日记与第一手纪事（外文 / 古文已译为流畅中文，保留第一人称口吻）。
 
 页面即 `app/index.html`，双击即可离线打开（`file://` 可用），也可部署到任意静态托管（GitHub Pages / Cloudflare Pages）。
